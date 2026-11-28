@@ -1,6 +1,6 @@
 {
  "title": "物奧進度",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "days": [
   {
    "date": "2026-11-02",
@@ -190,8 +190,6 @@
    "date": "2026-11-23",
    "weekday": "一",
    "items": [
-    {"id": 14002, "lesson": "LEC31", "topic": "天體消化", "q": "軌道方程（圓錐曲線）自己推一遍", "diff": "", "done": false, "doneAt": null, "slot": "早通勤", "note": "11/22 推到兩體問題（位能已完成）；早上接著推，先於 LEC32"},
-    {"id": 14001, "lesson": "LEC31", "topic": "天體消化", "q": "比奈公式自己推一遍", "diff": "", "done": false, "doneAt": null, "slot": "早通勤", "note": "11/22 推到兩體問題（位能已完成）；早上接著推，先於 LEC32"},
     {"id": 909, "lesson": "二期影片", "topic": "判斷軌道形狀", "q": "LEC32", "diff": "", "done": true, "doneAt": "2026-11-24", "slot": "圖書館"},
     {"id": 1, "lesson": "L05", "topic": "拋體運動", "q": "Q5", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
     {"id": 2, "lesson": "L05", "topic": "拋體運動", "q": "Q8", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
@@ -207,7 +205,7 @@
    "date": "2026-11-24",
    "weekday": "二",
    "items": [
-    {"id": 910, "lesson": "二期影片", "topic": "水星軌道進動", "q": "LEC33", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 910, "lesson": "二期影片", "topic": "水星軌道進動", "q": "LEC33", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "redo": true, "redoAt": "2026-11-29"},
     {"id": 3, "lesson": "L05", "topic": "拋體運動", "q": "Q10", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
     {"id": 4, "lesson": "L06", "topic": "質心", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
@@ -221,7 +219,7 @@
    "date": "2026-11-25",
    "weekday": "三",
    "items": [
-    {"id": 911, "lesson": "二期影片", "topic": "同步衛星", "q": "LEC34", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 911, "lesson": "二期影片", "topic": "同步衛星", "q": "LEC34", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "redo": true, "redoAt": "2026-11-29"},
     {"id": 5, "lesson": "L06", "topic": "質心", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
     {"id": 6, "lesson": "L06", "topic": "質心", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
@@ -249,7 +247,7 @@
    "date": "2026-11-27",
    "weekday": "五",
    "items": [
-    {"id": 913, "lesson": "二期影片", "topic": "大氣相關問題", "q": "LEC35-2", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 913, "lesson": "二期影片", "topic": "大氣相關問題", "q": "LEC35-2", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "redo": true, "redoAt": "2026-11-29"},
     {"id": 9, "lesson": "L06", "topic": "衝動量", "q": "Q7", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
     {"id": 10, "lesson": "L06", "topic": "衝動量", "q": "Q8", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
@@ -263,8 +261,8 @@
    "date": "2026-11-28",
    "weekday": "六",
    "items": [
-    {"id": 914, "lesson": "二期影片", "topic": "海水漲潮", "q": "LEC36", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 915, "lesson": "二期影片", "topic": "表面張力", "q": "LEC37", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 914, "lesson": "二期影片", "topic": "海水漲潮", "q": "LEC36", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "redo": true, "redoAt": "2026-11-29"},
+    {"id": 915, "lesson": "二期影片", "topic": "表面張力", "q": "LEC37", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "redo": true, "redoAt": "2026-11-29"},
     {"id": 11, "lesson": "L06", "topic": "力的分解與合成", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
     {"id": 12, "lesson": "L06", "topic": "終端速度", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
     {"id": 13, "lesson": "L06", "topic": "空氣阻力", "q": "Q1", "diff": "H", "done": false, "doneAt": null, "slot": "圖書館"}
