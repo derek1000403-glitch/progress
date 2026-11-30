@@ -12,7 +12,7 @@ import json, datetime as dt, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mark
 D = dt.date
-START = D(2026, 11, 30); EXAM = D(2027, 11, 7)
+START = D(2026, 12, 1); EXAM = D(2027, 11, 7)   # 12/1 凌晨補進 LEC08、09、13–16 的推導 PDF（原本 11/30）
 DIGEST = [D(2026, 11, 23), D(2026, 11, 24)]
 d = mark.load()
 WK = "日一二三四五六"
@@ -96,9 +96,13 @@ def lecno(it):
     return int(re.search(r'(\d+)', it['lesson']).group(1))
 probs12 = []
 last = None
+SKIP1 = {8, 9, 13, 14, 15, 16}                  # 一期沒剩習題、但推導 PDF 也要做的課
 for p in q1:                                   # 一期：每課第一題前放該課推導 PDF
     n = lecno(p)
-    if n != last: probs12.append(deriv(n)); last = n
+    if n != last:
+        for m in sorted(SKIP1):
+            if (last or 0) < m < n: probs12.append(deriv(m))
+        probs12.append(deriv(n)); last = n
     probs12.append(p)
 last = 22
 for p in q2:                                   # 二期：LEC23→，沒有習題的課（28–33）也補推導 PDF
@@ -138,7 +142,7 @@ endinfo = {}
 watched = {}                     # 影片 id → 排到的日期
 for i in [i for x in keep for i in x['items'] if i['id'] < 1000 and i['id'] > 900 and i.get('done') and not i.get('redo')]: watched[i['id']] = START - dt.timedelta(1)
 # 今天（11/30）已經在看 LEC38：916 排今天
-vid2.sort(key=lambda i: (i['id'] != 916, i['id']))
+vid2.sort(key=lambda i: (i['id'] not in (910, 916), i['id']))   # 12/1：LEC33＋LEC38
 front = []                       # 看完影片隔天優先做的推導 PDF
 def ok(it, x): return '_after' not in it or (it['_after'] in watched and watched[it['_after']] < x)
 def take(q, x, budget, out):
@@ -188,9 +192,8 @@ for day in days:
     vac = k in ('vac', 'hol')
     # 學校時段的額度（推導 PDF 算 2）；週末、假日在家做
     sb = 2 if k == 'final' else 3 if school else (3 if rev_today else 6 if vac else 4)
-    if x == START: sb = 0            # 11/30 晚上才重排：今天只看 LEC38，PDF 明天起
     if stage == 'v2':
-        nv = 2 if wd == 5 else 1
+        nv = 2 if (wd == 5 or x == START) else 1
         for _ in range(nv):
             if vid2: watch(vid2.pop(0), x, it)
         take(probs12, x, sb, it)
