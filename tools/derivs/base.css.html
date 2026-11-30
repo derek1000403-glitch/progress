@@ -1,0 +1,101 @@
+<style>
+@page{size:120mm 213mm;margin:9mm 7mm 11mm 7mm}
+:root{--ink:#1b2430;--muted:#5a6a79;--line:#d3dbe4;--blue:#1e4fb8;--red:#b42318;--amber:#a15c07;--teal:#0f766e;--pink:#be185d;--violet:#5b3fa0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:"Noto Sans CJK TC","Noto Sans TC",sans-serif;font-size:9.6pt;line-height:1.62;color:var(--ink);margin:0}
+b{font-weight:700}
+p{margin:1.2mm 0}
+ul.tight{margin:1mm 0;padding-left:4.5mm}
+ul.tight li{margin:.5mm 0}
+img.w100{width:100%;display:block;margin:1mm auto}
+img.w70{width:70%;display:block;margin:1mm auto}
+img.w60{width:60%;display:block;margin:1mm auto}
+figure{margin:1.5mm 0;break-inside:avoid}
+figcaption{font-size:8pt;color:var(--muted);line-height:1.5}
+.katex{font-size:1.06em}
+.katex-display{margin:1.2mm 0}
+/* 封面 */
+.cover .kicker{font-size:8.5pt;color:var(--muted);letter-spacing:.08em}
+.cover h1{font-family:"Noto Serif CJK TC",serif;font-size:21pt;line-height:1.25;margin:1mm 0 1mm;color:var(--ink)}
+.cover .sub{font-size:10pt;color:var(--blue);font-weight:700;margin-bottom:1mm}
+.cover .src{font-size:7.8pt;color:var(--muted)}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:.8mm 2mm;font-size:7.9pt;align-items:center;margin-top:1.5mm;line-height:1.45}
+/* 部分標題 */
+.part{break-before:page}
+.ph{display:flex;align-items:baseline;gap:2mm;background:var(--ink);color:#fff;border-radius:2mm;padding:2mm 3mm;margin-bottom:2.5mm}
+.ph .pn{font-family:"Noto Serif CJK TC",serif;font-size:17pt;font-weight:700;line-height:1}
+.ph .pt{font-size:13pt;font-weight:700;line-height:1.25}
+.ph .tm{margin-left:auto;font-size:7.5pt;opacity:.75;white-space:nowrap}
+h3{font-size:11pt;margin:4mm 0 1.5mm;line-height:1.35;break-after:avoid;display:flex;gap:1.6mm;align-items:baseline}
+h3 .no{font-size:8pt;color:#fff;background:var(--blue);border-radius:1mm;padding:.2mm 1.4mm;white-space:nowrap}
+h3 .no.ex{background:var(--violet)}
+h3 .ts{margin-left:auto;font-weight:400}
+/* 方框 */
+.box{border-radius:2mm;padding:1.8mm 2.8mm;margin:2mm 0;break-inside:avoid}
+.lbl{display:inline-block;font-size:7.8pt;font-weight:700;color:#fff;background:var(--c,#374151);border-radius:1mm;padding:0 1.5mm;margin-right:1.5mm;line-height:1.6;vertical-align:1px}
+.old{--c:var(--amber);background:#fdf6ec;border:1px solid #f0d9b5}
+.life{--c:var(--teal);background:#effaf8;border:1px solid #bfe6df}
+.frame{--c:var(--blue);background:#f2f6fd;border:1px solid #c9d7f3}
+.rule{--c:var(--red);background:#fff6f5;border:1.4px solid #e8a39c}
+.card{--c:#374151;background:#fff;border:1.2px solid #b9c4d0;break-inside:auto}
+.prob{--c:var(--violet);background:#f7f5fc;border:1px solid #d9cff0}
+.flist{--c:#374151;background:#f7f9fb;border:1px solid var(--line);break-inside:auto}
+.test{--c:#374151;background:#fff;border:1.2px dashed #9aa6b2;break-inside:auto}
+.rule{break-inside:auto}
+.card>.lbl,.rule>.lbl,.flist>.lbl,.test>.lbl{display:block;width:fit-content;break-after:avoid;margin-bottom:1mm}
+.ri,.q,.f,ol.tq>li,table,img,figure{break-inside:avoid}
+.bu{display:inline-block;font-size:7pt;font-weight:700;color:var(--teal);border:1px solid var(--teal);border-radius:3mm;padding:0 1.3mm;line-height:1.45;vertical-align:1px}
+.q{font-size:8.2pt;color:#46525f;border-left:2px solid #cfd6de;padding-left:2mm;margin:1.2mm 0;line-height:1.55}
+.ts{font-size:7.2pt;color:#8a96a3;white-space:nowrap}
+.small{font-size:8.2pt;color:var(--muted);line-height:1.55}
+.cond{display:inline-block;font-size:7.6pt;font-weight:700;color:var(--red);border:1px solid #e8a39c;background:#fff;border-radius:3mm;padding:0 1.6mm;margin-left:1.2mm;line-height:1.55;vertical-align:1px}
+.bl{display:inline-block;min-width:12mm;border-bottom:1.3px solid var(--ink);text-align:center;color:#8a96a3;font-size:8pt;line-height:1.25;margin:0 .6mm}
+/* 一步一小格 */
+.steps{border:1px solid var(--line);border-radius:2mm;padding:.5mm 2.5mm;margin:2mm 0}
+.st{display:grid;grid-template-columns:11mm 1fr;gap:2mm;padding:1.2mm 0;border-bottom:1px dashed var(--line);break-inside:avoid}
+.st:last-child{border-bottom:none}
+.st .k{font-size:7.6pt;font-weight:700;color:var(--blue);background:#e8effc;border-radius:1mm;text-align:center;height:fit-content;padding:.4mm 0;margin-top:.5mm}
+/* 模型卡五格 */
+table.slots{width:100%;border-collapse:collapse;font-size:8.8pt;margin-top:1mm}
+table.slots th{width:10mm;font-size:7.8pt;color:#fff;padding:.8mm 0;border-radius:1mm;vertical-align:top}
+table.slots td{padding:.8mm 0 .8mm 2mm;border-bottom:1px dashed var(--line)}
+table.slots tr:last-child td{border-bottom:none}
+table.slots tr>*{border-top:1.2mm solid #fff}
+.s-obj{background:#374151}.s-con{background:var(--red)}.s-arr{background:var(--blue)}.s-eq{background:var(--teal)}
+/* 推導 */
+.der{border:1px solid var(--line);border-radius:2mm;padding:1.5mm 2.8mm;margin:2mm 0;break-inside:avoid;background:#fff}
+.der ol{margin:.5mm 0;padding-left:5mm}
+.der li{margin:.6mm 0}
+.res{border:1.6px solid var(--blue);border-radius:1.5mm;padding:1mm 2.5mm;margin:1.5mm 0 .5mm;background:#f5f8ff;break-inside:avoid}
+.res.red{border-color:var(--red);background:#fff6f5}
+/* 規則 */
+.ri{margin:1.2mm 0}
+.rk{display:inline-block;font-size:7.6pt;font-weight:700;color:var(--red);background:#fde3e0;border-radius:1mm;padding:0 1.4mm;margin-right:1.3mm;line-height:1.6;vertical-align:1px}
+/* 表 */
+table.tbl{width:100%;border-collapse:collapse;font-size:8.3pt;margin:1.2mm 0;line-height:1.45}
+table.tbl th,table.tbl td{border:1px solid #cfd8e3;padding:.9mm 1.2mm;vertical-align:middle}
+table.tbl th{background:#eef2f7;font-weight:700}
+table.tbl td.c,table.tbl th.c{text-align:center}
+/* 範例流程 */
+.flow{margin:1.5mm 0;break-inside:avoid}
+.fk{display:inline-block;font-size:7.6pt;font-weight:700;color:#fff;background:var(--violet);border-radius:1mm;padding:0 1.5mm;margin-right:1.4mm;line-height:1.6;vertical-align:1px}
+.fk.g{background:var(--teal)}.fk.o{background:var(--amber)}
+.subq{margin:2.5mm 0 1mm;font-weight:700;color:var(--violet);break-after:avoid}
+/* 公式一覽 */
+.f{display:grid;grid-template-columns:7mm 1fr;gap:1.5mm;padding:.8mm 0;border-bottom:1px dashed var(--line);align-items:baseline}
+.f:last-child{border-bottom:none}
+.fn{font-size:7.5pt;color:var(--muted);text-align:right}
+.new{display:inline-block;font-size:6.8pt;font-weight:700;color:#fff;background:var(--pink);border-radius:1mm;padding:0 1mm;margin-left:1mm;line-height:1.5;vertical-align:1px}
+.oldtag{display:inline-block;font-size:6.8pt;color:var(--muted);border:1px solid #c2cad3;border-radius:1mm;padding:0 1mm;margin-left:1mm;line-height:1.4;vertical-align:1px}
+/* 答案 */
+.key{font-size:8pt;color:var(--muted);border-top:1px dashed #b9c4d0;padding-top:1mm;margin-top:2mm;line-height:1.6;break-inside:avoid}
+.key b{color:var(--ink)}
+ol.tq{margin:1mm 0;padding-left:5mm}
+ol.tq>li{margin:1.4mm 0}
+/* 水星條 */
+.bar{display:flex;height:6mm;border-radius:1mm;overflow:hidden;font-size:7.8pt;color:#fff;font-weight:700;margin:1.5mm 0 .5mm}
+.bar div{display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.b1{background:#7b8794}.b2{background:var(--pink)}
+.two{display:grid;grid-template-columns:34mm 1fr;gap:2.5mm;align-items:center}
+.nobr{break-inside:avoid}
+</style></head><body>

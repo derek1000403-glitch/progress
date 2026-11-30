@@ -1,0 +1,97 @@
+# 數學模組記號：
+#   \gR{..} \gL{..}  加減乘除：殘影（往右／往左黏過去）
+#   \nw{..}          剛黏好的新東西
+#   \cx{..}          約分：斜線畫掉
+#   \mvs{n}{..}      移項的來源；\mvd{n}{..} 移過去的位置（同一個 n 用箭頭連起來，可一對多）
+# (標籤, 式子)
+MODS = {
+('D1', 'M1'): [
+ ('框起來', r'\boxed{a=\dfrac{dv}{dt}}'),
+ ('移項', r'a\,\mvd{1}{dt}=\dfrac{dv}{\mvs{1}{dt}}'),
+ ('', r'\nw{a\,dt}=dv'),
+ ('積分', r'\mvs{1}{\textstyle\int}\qquad\mvd{1}{\textstyle\int}a\,dt=\mvd{1}{\textstyle\int}dv'),
+ ('', r'\nw{at+C_1}=\nw{v+C_2}'),
+ ('合併', r'at+\gR{C_1}=v+\gL{C_2}'),
+ ('', r'v=at+\nw{C}'),
+ ('代 t=0', r'v(0)=a\cdot\gR{0}+C'),
+ ('', r'\nw{v_0}=C'),
+ ('結果', r'v=at+\nw{v_0}\ \Rightarrow\ \boxed{v=v_0+at}')],
+('D1', 'M2'): [
+ ('框起來', r'\boxed{\dfrac{dx}{dt}=v_0+at}'),
+ ('移項', r'\dfrac{dx}{\mvs{1}{dt}}=(v_0+at)\,\mvd{1}{dt}'),
+ ('', r'dx=(v_0+at)\,\nw{dt}'),
+ ('積分', r'\mvs{1}{\textstyle\int}\qquad\mvd{1}{\textstyle\int}dx=\mvd{1}{\textstyle\int}(v_0+at)\,dt'),
+ ('', r'\nw{x}=\nw{v_0t+\tfrac12at^2}+C'),
+ ('代 t=0', r'x(0)=v_0\cdot\gR{0}+\tfrac12a\cdot\gR{0}+C'),
+ ('', r'\nw{x_0}=C'),
+ ('移項', r'x\,\mvd{1}{-x_0}=v_0t+\tfrac12at^2+\mvs{1}{x_0}'),
+ ('結果', r'\boxed{x\nw{-x_0}=v_0t+\tfrac12at^2}')],
+('D1', 'M3'): [
+ ('框起來', r'\Delta x=v_0\,\gL{t}+\tfrac12a\,\gL{t}^2\qquad t=\tfrac{v-v_0}{a}'),
+ ('', r'\Delta x=v_0\nw{\dfrac{v-v_0}{a}}+\tfrac12a\nw{\Big(\dfrac{v-v_0}{a}\Big)^2}'),
+ ('乘 2a', r'\gR{2a}\cdot\Delta x=\gR{2a}\cdot v_0\dfrac{v-v_0}{a}+\gR{2a}\cdot\tfrac12a\Big(\dfrac{v-v_0}{a}\Big)^2'),
+ ('', r'2a\Delta x=\nw{2v_0(v-v_0)}+\nw{(v-v_0)^2}'),
+ ('展開', r'2a\Delta x=\gR{2v_0v}-2v_0^2+v^2\gL{-2vv_0}+v_0^2'),
+ ('', r'2a\Delta x=\gR{-2v_0^2}+v^2+\gL{v_0^2}'),
+ ('', r'2a\Delta x=v^2\nw{-v_0^2}'),
+ ('移項', r'\mvd{1}{v_0^2}+2a\Delta x=v^2\,\mvs{1}{-v_0^2}'),
+ ('結果', r'\boxed{v^2=v_0^2+2a\Delta x}')],
+('D2', 'M1'): [
+ ('框起來', r'\boxed{\dfrac{dv}{dt}=-kv}'),
+ ('移項', r'\dfrac{dv}{\mvs{1}{dt}\,\mvd{2}{v}}=-k\,\mvs{2}{v}\,\mvd{1}{dt}'),
+ ('', r'\dfrac{dv}{\nw{v}}=-k\,\nw{dt}'),
+ ('積分', r'\mvs{1}{\textstyle\int}\qquad\mvd{1}{\textstyle\int}\dfrac{dv}{v}=\mvd{1}{\textstyle\int}-k\,dt'),
+ ('', r'\nw{\ln v}=\nw{-kt}+C'),
+ ('取 e', r'v=e^{-kt\gR{+C}}'),
+ ('', r'v=\nw{C_0}\,e^{-kt}'),
+ ('代 t=0', r'v(0)=C_0\,e^{\gR{0}}'),
+ ('', r'v_0=C_0\cdot\nw{1}'),
+ ('結果', r'\boxed{v=v_0e^{-kt}}\quad\text{（一式）}')],
+('D2', 'M2'): [
+ ('框起來', r'\boxed{dx=v_0e^{-kt}\,dt}'),
+ ('積分', r'\mvs{1}{\textstyle\int}\qquad\mvd{1}{\textstyle\int}dx=\mvd{1}{\textstyle\int}v_0e^{-kt}\,dt'),
+ ('', r'\nw{x}=\nw{-\dfrac{v_0}{k}e^{-kt}}+C'),
+ ('代 t=0', r'0=-\dfrac{v_0}{k}\gR{e^{0}}+C'),
+ ('', r'0=-\dfrac{v_0}{k}\cdot\nw{1}+C'),
+ ('移項', r'\mvd{1}{\dfrac{v_0}{k}}=\mvs{1}{-\dfrac{v_0}{k}}+C\ \ \Rightarrow\ \ C=\dfrac{v_0}{k}'),
+ ('合併', r'x=\gR{-\dfrac{v_0}{k}e^{-kt}}+\gL{\dfrac{v_0}{k}}'),
+ ('結果', r'\boxed{x=\nw{\dfrac{v_0}{k}\big(1-e^{-kt}\big)}}\quad\text{（二式）}')],
+('D2', 'M3'): [
+ ('框起來', r'x(t_1)=\dfrac{v_0}{k}\big(1-\gL{e^{-kt_1}}\big)\qquad e^{-kt_1}=\tfrac1n'),
+ ('', r'x(t_1)=\dfrac{v_0}{k}\big(1-\nw{\tfrac1n}\big)'),
+ ('合併', r'x(t_1)=\dfrac{v_0}{k}\big(\gR{1}-\gL{\tfrac1n}\big)'),
+ ('', r'x(t_1)=\dfrac{v_0}{k}\cdot\nw{\dfrac{n-1}{n}}'),
+ ('比例', r'\dfrac{x(t_1)}{x_{\max}}=\cfrac{\cx{\dfrac{v_0}{k}}\cdot\dfrac{n-1}{n}}{\cx{\dfrac{v_0}{k}}}'),
+ ('結果', r'\boxed{\dfrac{x(t_1)}{x_{\max}}=\dfrac{n-1}{n}}')],
+('D3', 'M1'): [
+ ('框起來', r'y=v_0\sin\theta\,\gL{t}-\tfrac12g\,\gL{t}^2\qquad t=\tfrac{x}{v_0\cos\theta}'),
+ ('', r'y=v_0\sin\theta\nw{\dfrac{x}{v_0\cos\theta}}-\tfrac12g\nw{\dfrac{x^2}{v_0^2\cos^2\theta}}'),
+ ('約分', r'y=\cx{v_0}\sin\theta\dfrac{x}{\cx{v_0}\cos\theta}-\dfrac{gx^2}{2v_0^2\cos^2\theta}'),
+ ('', r'y=\dfrac{\gR{\sin\theta}}{\gL{\cos\theta}}\,x-\dfrac{gx^2}{2v_0^2\cos^2\theta}'),
+ ('結果', r'\boxed{y=\nw{\tan\theta}\,x-\dfrac{g\,x^2}{2v_0^2\cos^2\theta}}')],
+('D4', 'M1'): [
+ ('(一)÷(二)', r'\dfrac{\cx{OA}\cos\theta}{\cx{OA}\sin\theta}=\dfrac{v_0\cos(\alpha+\theta)\,\cx{t}}{v_0\sin(\alpha+\theta)\,\cx{t}-\tfrac12g\,t^{\cx{2}}}'),
+ ('', r'\dfrac{\cos\theta}{\sin\theta}=\dfrac{v_0\cos(\alpha+\theta)}{v_0\sin(\alpha+\theta)-\tfrac12g\nw{t}}'),
+ ('交叉相乘', r'\gR{\cos\theta}\big[v_0\sin(\alpha+\theta)-\tfrac12gt\big]=\gL{\sin\theta}\,v_0\cos(\alpha+\theta)'),
+ ('移項', r'v_0\sin(\alpha+\theta)\cos\theta\,\mvd{2}{-v_0\cos(\alpha+\theta)\sin\theta}\,\mvs{1}{-\tfrac12gt\cos\theta}=\mvs{2}{v_0\cos(\alpha+\theta)\sin\theta}\,\mvd{1}{+\tfrac12gt\cos\theta}'),
+ ('', r'v_0\big[\sin(\alpha+\theta)\cos\theta\nw{-\cos(\alpha+\theta)\sin\theta}\big]=\nw{\tfrac12g\cos\theta\,t}'),
+ ('配對', r'v_0\big[\gR{\sin(\alpha+\theta)\cos\theta}-\gL{\cos(\alpha+\theta)\sin\theta}\big]=\tfrac12g\cos\theta\,t'),
+ ('', r'v_0\,\nw{\sin\alpha}=\tfrac12g\cos\theta\,t'),
+ ('移項', r'v_0\sin\alpha\cdot\mvd{1}{\dfrac{1}{\frac12g\cos\theta}}=\mvs{1}{\tfrac12g\cos\theta}\,t'),
+ ('結果', r'\boxed{t=\dfrac{2v_0\sin\alpha}{g\cos\theta}}\quad\text{（三）}')],
+('D4', 'M2'): [
+ ('框起來', r'OA=\dfrac{\gR{2v_0^2}\,\sin\alpha\cos(\alpha+\theta)}{\gR{g\cos^2\theta}}'),
+ ('', r'OA\propto\nw{\sin\alpha\cos(\alpha+\theta)}'),
+ ('對 α 微分', r'\nw{\cos\alpha}\cos(\alpha+\theta)+\sin\alpha\,\nw{\big(-\sin(\alpha+\theta)\big)}=0'),
+ ('配對', r'\gR{\cos\alpha\cos(\alpha+\theta)}-\gL{\sin\alpha\sin(\alpha+\theta)}=0'),
+ ('', r'\nw{\cos(2\alpha+\theta)}=0'),
+ ('結果', r'2\alpha+\theta=90^\circ\ \Rightarrow\ \boxed{\alpha=\dfrac{\pi}{4}-\dfrac{\theta}{2}}')],
+('D5', 'M1'): [
+ ('框起來', r'\boxed{x^2+y^2}\quad\text{和}\quad\boxed{z+\tfrac12gt^2}'),
+ ('平方相加', r'x^2+y^2=v_0^2\sin^2\theta\,t^2\,\gR{\cos^2\varphi}+v_0^2\sin^2\theta\,t^2\,\gL{\sin^2\varphi}'),
+ ('', r'x^2+y^2=v_0^2\sin^2\theta\,t^2\cdot\nw{1}'),
+ ('移項', r'z\,\mvd{1}{+\tfrac12gt^2}=v_0\cos\theta\,t\,\mvs{1}{-\tfrac12gt^2}'),
+ ('平方', r'(z+\tfrac12gt^2)^{\nw{2}}=v_0^{\nw{2}}\cos^{\nw{2}}\theta\,t^{\nw{2}}'),
+ ('相加', r'x^2+y^2+(z+\tfrac12gt^2)^2=v_0^2t^2\big(\gR{\sin^2\theta}+\gL{\cos^2\theta}\big)'),
+ ('結果', r'\boxed{x^2+y^2+\big(z+\tfrac12gt^2\big)^2=(v_0t)^2\cdot\nw{1}}')],
+}
