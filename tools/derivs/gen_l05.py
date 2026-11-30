@@ -354,25 +354,17 @@ CSS = CSS.replace('</style>', '''
 
 def doc(book):
     parts = []
-    parts.append(f'''<section class="cover">
-<div class="kicker">物奧第一期・推導 PDF（樣品）</div>
-<h1>L05　運動學與拋體：推導</h1>
-
-<div class="src">依 LEC05 教學檔整理｜2026/11/30</div>
-<table class="tbl"><tr><th>編號</th><th>推導</th><th>拍數</th></tr>
-{''.join(f'<tr><td class="c">{d["key"]}</td><td>{d["title"]}</td><td class="c">{len(d["beats"])}</td></tr>' for d in D)}
-</table>
-</section>''')
+    TITLE = 'L05　運動學與拋體：推導'
     if book == 1:
-     parts.append('<section class="pb"><div class="partcover"><h2>第一輪　完整版</h2></div></section>')
+     parts.append(f'<section><div class="partcover"><div class="small">{TITLE}</div><h2>第一輪　完整版</h2></div></section>')
     for i, d in enumerate(D):
         if book == 1: parts.append(deriv_block(d, 'full', i == 0))
     if book == 2:
-     parts.append('<section class="pb"><div class="partcover"><h2>第二輪　接話版</h2></div></section>')
+     parts.append(f'<section><div class="partcover"><div class="small">{TITLE}</div><h2>第二輪　接話版</h2></div></section>')
     for i, d in enumerate(D):
         if book == 2: parts.append(deriv_block(d, 'drill', i == 0))
     rows = ''.join(f'<tr><td class="c">{d["key"]}</td><td>{d["goal"]}</td><td></td><td></td><td></td></tr>' for d in D)
-    if book == 3: parts.append(f'''<section class="pb"><div class="partcover"><h2>第三輪　默寫</h2></div>
+    if book == 3: parts.append(f'''<section><div class="partcover"><div class="small">{TITLE}</div><h2>第三輪　默寫</h2></div>
 <table class="tbl drill"><tr><th>編號</th><th>目標</th><th class="c" style="width:16mm">第一輪</th><th class="c" style="width:16mm">第二輪</th><th class="c" style="width:16mm">第三輪</th></tr>{rows}</table>
 <div class="box prob" style="margin-top:4mm"><span class="lbl">今天的習題（講義 L05）</span>
 <table class="tbl drill" style="margin-top:2mm"><tr><th style="width:12mm">題</th><th>你站在哪／第一根箭頭</th><th style="width:22mm">完成</th></tr>
