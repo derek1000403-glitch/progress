@@ -251,7 +251,7 @@ class Region:
             ay, ax, rad = anchors[k - 1]
             ys, xs = np.nonzero(full == k)
             self.pockets.append(dict(reg=self, k=k, ay=ay, ax=ax, rad=rad, area=area, used=0.0, n=0,
-                                     z=min(1.35, max(0.88, (area / 40000.0) ** 0.25)),
+                                     z=min(1.6, max(0.88, (area / 40000.0) ** 0.27)),      # 空白越大字越大
                                      bw=(xs.max() - xs.min()) / S, bh=(ys.max() - ys.min()) / S))
 
     def reset(self):
@@ -316,9 +316,9 @@ def layout(key, words, regions, widths):
                          em=widths.get(f'{fi}|{wt}|{t}', float(len(t)))))
     A = sum(p['area'] for p in pockets)
     U = sum(s['g'] ** 2 * s['em'] for s in spec)
-    tot_share = sum(p['area'] ** 0.62 for p in pockets)
+    tot_share = sum(p['area'] ** 0.85 for p in pockets)
     for p in pockets:
-        p['share'] = p['area'] ** 0.62 / tot_share
+        p['share'] = p['area'] ** 0.85 / tot_share
 
     def run(S0, allow_drop):
         for r in regions:
