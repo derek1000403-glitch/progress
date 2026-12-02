@@ -1,6 +1,6 @@
 {
  "title": "物奧進度",
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "days": [
   {
    "date": "2026-11-02",
@@ -275,45 +275,29 @@
   {
    "date": "2026-12-01",
    "weekday": "二",
-   "items": [
-    {"id": 910, "lesson": "二期影片", "topic": "水星軌道進動", "q": "LEC33", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "redo": true, "redoAt": "2026-11-29"},
-    {"id": 916, "lesson": "二期影片", "topic": "站在水上", "q": "LEC38", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 15005, "lesson": "L05", "topic": "推導＋習題 PDF", "q": "推導 L05", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 1, "lesson": "L05", "topic": "拋體運動", "q": "Q5", "diff": "E", "done": false, "doneAt": null, "slot": "學校"}
-   ],
+   "items": [],
    "plan": {
-    "學校": "推導 PDF：L05＋1 題（推到熟、寫到順）",
-    "圖書館": "看 LEC33、LEC38（專心建觀念：卡住先講自己理解到哪，再問）",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+    "圖書館": "（這天沒完成的進度已順延到 12/3 起的新排程）"
    }
   },
   {
    "date": "2026-12-02",
    "weekday": "三",
-   "items": [
-    {"id": 911, "lesson": "二期影片", "topic": "同步衛星", "q": "LEC34", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "redo": true, "redoAt": "2026-11-29"},
-    {"id": 2, "lesson": "L05", "topic": "拋體運動", "q": "Q8", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 3, "lesson": "L05", "topic": "拋體運動", "q": "Q10", "diff": "E", "done": false, "doneAt": null, "slot": "學校"}
-   ],
+   "items": [],
    "plan": {
-    "學校": "2 題（推到熟、寫到順）",
-    "圖書館": "看 LEC34（專心建觀念：卡住先講自己理解到哪，再問）",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+    "圖書館": "（這天沒完成的進度已順延到 12/3 起的新排程）"
    }
   },
   {
    "date": "2026-12-03",
    "weekday": "四",
    "items": [
-    {"id": 913, "lesson": "二期影片", "topic": "大氣相關問題", "q": "LEC35-2", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "redo": true, "redoAt": "2026-11-29"},
-    {"id": 15006, "lesson": "L06", "topic": "推導＋習題 PDF", "q": "推導 L06", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 4, "lesson": "L06", "topic": "質心", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"}
+    {"id": 910, "lesson": "二期影片", "topic": "水星軌道進動", "q": "LEC33", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "redo": true, "redoAt": "2026-11-29"},
+    {"id": 15005, "lesson": "L05", "topic": "推導＋習題 PDF", "q": "推導 L05", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
-    "學校": "推導 PDF：L06＋1 題（推到熟、寫到順）",
-    "圖書館": "看 LEC35-2（專心建觀念：卡住先講自己理解到哪，再問）",
+    "學校": "推導 PDF：L05（推到熟、寫到順）",
+    "圖書館": "看 LEC33（專心建觀念：卡住先講自己理解到哪，再問）",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -322,14 +306,12 @@
    "date": "2026-12-04",
    "weekday": "五",
    "items": [
-    {"id": 914, "lesson": "二期影片", "topic": "海水漲潮", "q": "LEC36", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "redo": true, "redoAt": "2026-11-29"},
-    {"id": 5, "lesson": "L06", "topic": "質心", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 6, "lesson": "L06", "topic": "質心", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 7, "lesson": "L06", "topic": "衝動量", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "學校"}
+    {"id": 911, "lesson": "二期影片", "topic": "同步衛星", "q": "LEC34", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "redo": true, "redoAt": "2026-11-29"},
+    {"id": 15006, "lesson": "L06", "topic": "推導＋習題 PDF", "q": "推導 L06", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
-    "學校": "3 題（推到熟、寫到順）",
-    "圖書館": "看 LEC36（專心建觀念：卡住先講自己理解到哪，再問）",
+    "學校": "推導 PDF：L06（推到熟、寫到順）",
+    "圖書館": "看 LEC34（專心建觀念：卡住先講自己理解到哪，再問）",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -338,16 +320,15 @@
    "date": "2026-12-05",
    "weekday": "六",
    "items": [
+    {"id": 913, "lesson": "二期影片", "topic": "大氣相關問題", "q": "LEC35-2", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "redo": true, "redoAt": "2026-11-29"},
+    {"id": 914, "lesson": "二期影片", "topic": "海水漲潮", "q": "LEC36", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "redo": true, "redoAt": "2026-11-29"},
     {"id": 915, "lesson": "二期影片", "topic": "表面張力", "q": "LEC37", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "redo": true, "redoAt": "2026-11-29"},
-    {"id": 917, "lesson": "二期影片", "topic": "設計風車", "q": "LEC39", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 8, "lesson": "L06", "topic": "衝動量", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 9, "lesson": "L06", "topic": "衝動量", "q": "Q7", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 10, "lesson": "L06", "topic": "衝動量", "q": "Q8", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 11, "lesson": "L06", "topic": "力的分解與合成", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
+    {"id": 15007, "lesson": "L07", "topic": "推導＋習題 PDF", "q": "推導 L07", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15008, "lesson": "L08", "topic": "推導＋習題 PDF", "q": "推導 L08", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "看 LEC37、LEC39（專心建觀念：卡住先講自己理解到哪，再問）＋4 題",
+    "圖書館": "看 LEC35-2、LEC36、LEC37（專心建觀念：卡住先講自己理解到哪，再問）＋推導 PDF：L07、L08",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -366,13 +347,12 @@
    "date": "2026-12-07",
    "weekday": "一",
    "items": [
-    {"id": 918, "lesson": "二期影片", "topic": "心臟和血管", "q": "LEC40", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 15139, "lesson": "二期LEC39", "topic": "推導＋習題 PDF", "q": "推導 LEC39", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 12, "lesson": "L06", "topic": "終端速度", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"}
+    {"id": 916, "lesson": "二期影片", "topic": "站在水上", "q": "LEC38", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 15009, "lesson": "L09", "topic": "推導＋習題 PDF", "q": "推導 L09", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
-    "學校": "推導 PDF：LEC39＋1 題（推到熟、寫到順）",
-    "圖書館": "看 LEC40（專心建觀念：卡住先講自己理解到哪，再問）",
+    "學校": "推導 PDF：L09（推到熟、寫到順）",
+    "圖書館": "看 LEC38（專心建觀念：卡住先講自己理解到哪，再問）",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -381,13 +361,12 @@
    "date": "2026-12-08",
    "weekday": "二",
    "items": [
-    {"id": 919, "lesson": "二期影片", "topic": "為甚麼會感到熱", "q": "LEC41", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 15140, "lesson": "二期LEC40", "topic": "推導＋習題 PDF", "q": "推導 LEC40", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 13, "lesson": "L06", "topic": "空氣阻力", "q": "Q1", "diff": "H", "done": false, "doneAt": null, "slot": "學校"}
+    {"id": 917, "lesson": "二期影片", "topic": "設計風車", "q": "LEC39", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 15010, "lesson": "L10", "topic": "推導＋習題 PDF", "q": "推導 L10", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
-    "學校": "推導 PDF：LEC40＋1 題（推到熟、寫到順）",
-    "圖書館": "看 LEC41（專心建觀念：卡住先講自己理解到哪，再問）",
+    "學校": "推導 PDF：L10（推到熟、寫到順）",
+    "圖書館": "看 LEC39（專心建觀念：卡住先講自己理解到哪，再問）",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -396,13 +375,12 @@
    "date": "2026-12-09",
    "weekday": "三",
    "items": [
-    {"id": 920, "lesson": "二期影片", "topic": "耦合系統", "q": "LEC42", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 15141, "lesson": "二期LEC41", "topic": "推導＋習題 PDF", "q": "推導 LEC41", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 14, "lesson": "L06", "topic": "空氣阻力", "q": "Q2", "diff": "H", "done": false, "doneAt": null, "slot": "學校"}
+    {"id": 918, "lesson": "二期影片", "topic": "心臟和血管", "q": "LEC40", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 15139, "lesson": "二期LEC39", "topic": "推導＋習題 PDF", "q": "推導 LEC39", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
-    "學校": "推導 PDF：LEC41＋1 題（推到熟、寫到順）",
-    "圖書館": "看 LEC42（專心建觀念：卡住先講自己理解到哪，再問）",
+    "學校": "推導 PDF：LEC39（推到熟、寫到順）",
+    "圖書館": "看 LEC40（專心建觀念：卡住先講自己理解到哪，再問）",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -411,13 +389,12 @@
    "date": "2026-12-10",
    "weekday": "四",
    "items": [
-    {"id": 921, "lesson": "二期影片", "topic": "簡正模", "q": "LEC43", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 15142, "lesson": "二期LEC42", "topic": "推導＋習題 PDF", "q": "推導 LEC42", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 15, "lesson": "L06", "topic": "摩擦力", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"}
+    {"id": 919, "lesson": "二期影片", "topic": "為甚麼會感到熱", "q": "LEC41", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 15140, "lesson": "二期LEC40", "topic": "推導＋習題 PDF", "q": "推導 LEC40", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
-    "學校": "推導 PDF：LEC42＋1 題（推到熟、寫到順）",
-    "圖書館": "看 LEC43（專心建觀念：卡住先講自己理解到哪，再問）",
+    "學校": "推導 PDF：LEC40（推到熟、寫到順）",
+    "圖書館": "看 LEC41（專心建觀念：卡住先講自己理解到哪，再問）",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -426,13 +403,12 @@
    "date": "2026-12-11",
    "weekday": "五",
    "items": [
-    {"id": 922, "lesson": "二期影片", "topic": "甚麼是波", "q": "LEC44", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 15143, "lesson": "二期LEC43", "topic": "推導＋習題 PDF", "q": "推導 LEC43", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 16, "lesson": "L06", "topic": "摩擦力", "q": "Q4", "diff": "E", "done": false, "doneAt": null, "slot": "學校"}
+    {"id": 920, "lesson": "二期影片", "topic": "耦合系統", "q": "LEC42", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 15141, "lesson": "二期LEC41", "topic": "推導＋習題 PDF", "q": "推導 LEC41", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
-    "學校": "推導 PDF：LEC43＋1 題（推到熟、寫到順）",
-    "圖書館": "看 LEC44（專心建觀念：卡住先講自己理解到哪，再問）",
+    "學校": "推導 PDF：LEC41（推到熟、寫到順）",
+    "圖書館": "看 LEC42（專心建觀念：卡住先講自己理解到哪，再問）",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -441,15 +417,15 @@
    "date": "2026-12-12",
    "weekday": "六",
    "items": [
+    {"id": 921, "lesson": "二期影片", "topic": "簡正模", "q": "LEC43", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 922, "lesson": "二期影片", "topic": "甚麼是波", "q": "LEC44", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
     {"id": 923, "lesson": "二期影片", "topic": "縱波、聲波、扭波", "q": "LEC45", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 924, "lesson": "二期影片", "topic": "海嘯", "q": "LEC46", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 15144, "lesson": "二期LEC44", "topic": "推導＋習題 PDF", "q": "推導 LEC44", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 17, "lesson": "L06", "topic": "摩擦力", "q": "Q6", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 18, "lesson": "L06", "topic": "摩擦力", "q": "Q7", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
+    {"id": 15142, "lesson": "二期LEC42", "topic": "推導＋習題 PDF", "q": "推導 LEC42", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15011, "lesson": "L11", "topic": "推導＋習題 PDF", "q": "推導 L11", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "看 LEC45、LEC46（專心建觀念：卡住先講自己理解到哪，再問）＋推導 PDF：LEC44＋2 題",
+    "圖書館": "看 LEC43、LEC44、LEC45（專心建觀念：卡住先講自己理解到哪，再問）＋推導 PDF：LEC42、L11",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -458,12 +434,13 @@
    "date": "2026-12-13",
    "weekday": "日",
    "items": [
-    {"id": 15145, "lesson": "二期LEC45", "topic": "推導＋習題 PDF", "q": "推導 LEC45", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 15146, "lesson": "二期LEC46", "topic": "推導＋習題 PDF", "q": "推導 LEC46", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+    {"id": 924, "lesson": "二期影片", "topic": "海嘯", "q": "LEC46", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 15143, "lesson": "二期LEC43", "topic": "推導＋習題 PDF", "q": "推導 LEC43", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15144, "lesson": "二期LEC44", "topic": "推導＋習題 PDF", "q": "推導 LEC44", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：LEC45、LEC46",
+    "圖書館": "看 LEC46（專心建觀念：卡住先講自己理解到哪，再問）＋推導 PDF：LEC43、LEC44",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -472,15 +449,13 @@
    "date": "2026-12-14",
    "weekday": "一",
    "items": [
-    {"id": 15007, "lesson": "L07", "topic": "推導＋習題 PDF", "q": "推導 L07", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 19, "lesson": "L07", "topic": "相對運動", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 20, "lesson": "L07", "topic": "木塊傾倒問題", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 21, "lesson": "L07", "topic": "木塊傾倒問題", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 22, "lesson": "L07", "topic": "向心力", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
+    {"id": 15145, "lesson": "二期LEC45", "topic": "推導＋習題 PDF", "q": "推導 LEC45", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15146, "lesson": "二期LEC46", "topic": "推導＋習題 PDF", "q": "推導 LEC46", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15012, "lesson": "L12", "topic": "推導＋習題 PDF", "q": "推導 L12", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
-    "學校": "推導 PDF：L07＋1 題（推到熟、寫到順）",
-    "圖書館": "3 題",
+    "學校": "推導 PDF：LEC45（推到熟、寫到順）",
+    "圖書館": "推導 PDF：LEC46、L12",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -489,12 +464,147 @@
    "date": "2026-12-15",
    "weekday": "二",
    "items": [
-    {"id": 23, "lesson": "L07", "topic": "摩擦力範圍", "q": "Q1", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 24, "lesson": "L07", "topic": "靜力平衡", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 25, "lesson": "L07", "topic": "靜力平衡", "q": "Q6", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 26, "lesson": "L07", "topic": "靜力平衡", "q": "Q7", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 27, "lesson": "L07", "topic": "靜力平衡", "q": "Q9", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 28, "lesson": "L07", "topic": "靜力平衡", "q": "Q10", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
+    {"id": 15013, "lesson": "L13", "topic": "推導＋習題 PDF", "q": "推導 L13", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15014, "lesson": "L14", "topic": "推導＋習題 PDF", "q": "推導 L14", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15015, "lesson": "L15", "topic": "推導＋習題 PDF", "q": "推導 L15", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+   ],
+   "plan": {
+    "學校": "推導 PDF：L13（推到熟、寫到順）",
+    "圖書館": "推導 PDF：L14、L15",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "三",
+   "items": [
+    {"id": 15016, "lesson": "L16", "topic": "推導＋習題 PDF", "q": "推導 L16", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15017, "lesson": "L17", "topic": "推導＋習題 PDF", "q": "推導 L17", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15018, "lesson": "L18", "topic": "推導＋習題 PDF", "q": "推導 L18", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+   ],
+   "plan": {
+    "學校": "推導 PDF：L16（推到熟、寫到順）",
+    "圖書館": "推導 PDF：L17、L18",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "四",
+   "items": [
+    {"id": 15019, "lesson": "L19", "topic": "推導＋習題 PDF", "q": "推導 L19", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15020, "lesson": "L20", "topic": "推導＋習題 PDF", "q": "推導 L20", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15021, "lesson": "L21", "topic": "推導＋習題 PDF", "q": "推導 L21", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+   ],
+   "plan": {
+    "學校": "推導 PDF：L19（推到熟、寫到順）",
+    "圖書館": "推導 PDF：L20、L21",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "五",
+   "items": [
+    {"id": 15022, "lesson": "L22", "topic": "推導＋習題 PDF", "q": "推導 L22", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15023, "lesson": "L23", "topic": "推導＋習題 PDF", "q": "推導 L23", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15123, "lesson": "二期LEC23", "topic": "推導＋習題 PDF", "q": "推導 LEC23", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+   ],
+   "plan": {
+    "學校": "推導 PDF：L22（推到熟、寫到順）",
+    "圖書館": "推導 PDF：L23、LEC23",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "六",
+   "items": [
+    {"id": 15124, "lesson": "二期LEC24", "topic": "推導＋習題 PDF", "q": "推導 LEC24", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15125, "lesson": "二期LEC25", "topic": "推導＋習題 PDF", "q": "推導 LEC25", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15126, "lesson": "二期LEC26", "topic": "推導＋習題 PDF", "q": "推導 LEC26", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+   ],
+   "plan": {
+    "學校": "週末／假日：推導和題目併進圖書館",
+    "圖書館": "推導 PDF：LEC24、LEC25、LEC26",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "日",
+   "items": [
+    {"id": 15127, "lesson": "二期LEC27", "topic": "推導＋習題 PDF", "q": "推導 LEC27", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15128, "lesson": "二期LEC28", "topic": "推導＋習題 PDF", "q": "推導 LEC28", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15129, "lesson": "二期LEC29", "topic": "推導＋習題 PDF", "q": "推導 LEC29", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+   ],
+   "plan": {
+    "學校": "週末／假日：推導和題目併進圖書館",
+    "圖書館": "推導 PDF：LEC27、LEC28、LEC29",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "一",
+   "items": [
+    {"id": 15130, "lesson": "二期LEC30", "topic": "推導＋習題 PDF", "q": "推導 LEC30", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15131, "lesson": "二期LEC31", "topic": "推導＋習題 PDF", "q": "推導 LEC31", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15132, "lesson": "二期LEC32", "topic": "推導＋習題 PDF", "q": "推導 LEC32", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+   ],
+   "plan": {
+    "學校": "推導 PDF：LEC30（推到熟、寫到順）",
+    "圖書館": "推導 PDF：LEC31、LEC32",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "二",
+   "items": [
+    {"id": 15133, "lesson": "二期LEC33", "topic": "推導＋習題 PDF", "q": "推導 LEC33", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15134, "lesson": "二期LEC34", "topic": "推導＋習題 PDF", "q": "推導 LEC34", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15135, "lesson": "二期LEC35", "topic": "推導＋習題 PDF", "q": "推導 LEC35", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+   ],
+   "plan": {
+    "學校": "推導 PDF：LEC33（推到熟、寫到順）",
+    "圖書館": "推導 PDF：LEC34、LEC35",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "三",
+   "items": [
+    {"id": 15136, "lesson": "二期LEC36", "topic": "推導＋習題 PDF", "q": "推導 LEC36", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15137, "lesson": "二期LEC37", "topic": "推導＋習題 PDF", "q": "推導 LEC37", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 15138, "lesson": "二期LEC38", "topic": "推導＋習題 PDF", "q": "推導 LEC38", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+   ],
+   "plan": {
+    "學校": "推導 PDF：LEC36（推到熟、寫到順）",
+    "圖書館": "推導 PDF：LEC37、LEC38",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "四",
+   "items": [
+    {"id": 1, "lesson": "L05", "topic": "拋體運動", "q": "Q5", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 2, "lesson": "L05", "topic": "拋體運動", "q": "Q8", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 3, "lesson": "L05", "topic": "拋體運動", "q": "Q10", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 4, "lesson": "L06", "topic": "質心", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 5, "lesson": "L06", "topic": "質心", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 6, "lesson": "L06", "topic": "質心", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "3 題（推到熟、寫到順）",
@@ -504,40 +614,109 @@
    }
   },
   {
-   "date": "2026-12-16",
-   "weekday": "三",
+   "date": "2026-12-25",
+   "weekday": "五",
    "items": [
-    {"id": 29, "lesson": "L07", "topic": "靜力平衡", "q": "Q11", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 15008, "lesson": "L08", "topic": "推導＋習題 PDF", "q": "推導 L08", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 15009, "lesson": "L09", "topic": "推導＋習題 PDF", "q": "推導 L09", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+    {"id": 7, "lesson": "L06", "topic": "衝動量", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 8, "lesson": "L06", "topic": "衝動量", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 9, "lesson": "L06", "topic": "衝動量", "q": "Q7", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 10, "lesson": "L06", "topic": "衝動量", "q": "Q8", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 11, "lesson": "L06", "topic": "力的分解與合成", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 12, "lesson": "L06", "topic": "終端速度", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
-    "學校": "推導 PDF：L08＋1 題（推到熟、寫到順）",
-    "圖書館": "推導 PDF：L09",
+    "學校": "週末／假日：推導和題目併進圖書館",
+    "圖書館": "6 題",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
   },
   {
-   "date": "2026-12-17",
-   "weekday": "四",
+   "date": "2026-12-26",
+   "weekday": "六",
    "items": [
-    {"id": 15010, "lesson": "L10", "topic": "推導＋習題 PDF", "q": "推導 L10", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 30, "lesson": "L10", "topic": "能量基礎", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 31, "lesson": "L10", "topic": "能量基礎", "q": "Q4", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 32, "lesson": "L10", "topic": "能量基礎", "q": "Q6", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 33, "lesson": "L10", "topic": "能量基礎", "q": "Q8", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
+    {"id": 10001, "lesson": "初選歷屆", "topic": "初選 2026", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
    ],
    "plan": {
-    "學校": "推導 PDF：L10＋1 題（推到熟、寫到順）",
+    "學校": "週末／假日：推導和題目併進圖書館",
+    "圖書館": "計時作答：初選 2026",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "日",
+   "items": [
+    {"id": 10101, "lesson": "初選歷屆", "topic": "初選 2026 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 13, "lesson": "L06", "topic": "空氣阻力", "q": "Q1", "diff": "H", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 14, "lesson": "L06", "topic": "空氣阻力", "q": "Q2", "diff": "H", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 15, "lesson": "L06", "topic": "摩擦力", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
+   ],
+   "plan": {
+    "學校": "週末／假日：推導和題目併進圖書館",
+    "圖書館": "3 題＋檢討初選 2026",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "一",
+   "items": [
+    {"id": 16, "lesson": "L06", "topic": "摩擦力", "q": "Q4", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 17, "lesson": "L06", "topic": "摩擦力", "q": "Q6", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 18, "lesson": "L06", "topic": "摩擦力", "q": "Q7", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 19, "lesson": "L07", "topic": "相對運動", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 20, "lesson": "L07", "topic": "木塊傾倒問題", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 21, "lesson": "L07", "topic": "木塊傾倒問題", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
+   ],
+   "plan": {
+    "學校": "3 題（推到熟、寫到順）",
     "圖書館": "3 題",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
   },
   {
-   "date": "2026-12-18",
-   "weekday": "五",
+   "date": "2026-12-29",
+   "weekday": "二",
+   "items": [
+    {"id": 22, "lesson": "L07", "topic": "向心力", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 23, "lesson": "L07", "topic": "摩擦力範圍", "q": "Q1", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 24, "lesson": "L07", "topic": "靜力平衡", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 25, "lesson": "L07", "topic": "靜力平衡", "q": "Q6", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 26, "lesson": "L07", "topic": "靜力平衡", "q": "Q7", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 27, "lesson": "L07", "topic": "靜力平衡", "q": "Q9", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
+   ],
+   "plan": {
+    "學校": "3 題（推到熟、寫到順）",
+    "圖書館": "3 題",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "三",
+   "items": [
+    {"id": 28, "lesson": "L07", "topic": "靜力平衡", "q": "Q10", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 29, "lesson": "L07", "topic": "靜力平衡", "q": "Q11", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 30, "lesson": "L10", "topic": "能量基礎", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 31, "lesson": "L10", "topic": "能量基礎", "q": "Q4", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 32, "lesson": "L10", "topic": "能量基礎", "q": "Q6", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 33, "lesson": "L10", "topic": "能量基礎", "q": "Q8", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
+   ],
+   "plan": {
+    "學校": "3 題（推到熟、寫到順）",
+    "圖書館": "3 題",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "四",
    "items": [
     {"id": 34, "lesson": "L10", "topic": "功率", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
     {"id": 35, "lesson": "L10", "topic": "功率", "q": "Q4", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
@@ -554,228 +733,19 @@
    }
   },
   {
-   "date": "2026-12-19",
-   "weekday": "六",
-   "items": [
-    {"id": 10001, "lesson": "初選歷屆", "topic": "初選 2026", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
-   ],
-   "plan": {
-    "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選 2026",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2026-12-20",
-   "weekday": "日",
-   "items": [
-    {"id": 10101, "lesson": "初選歷屆", "topic": "初選 2026 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
-    {"id": 40, "lesson": "L10", "topic": "擺跟釘子", "q": "Q3", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 15011, "lesson": "L11", "topic": "推導＋習題 PDF", "q": "推導 L11", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
-   ],
-   "plan": {
-    "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：L11＋1 題＋檢討初選 2026",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2026-12-21",
-   "weekday": "一",
-   "items": [
-    {"id": 41, "lesson": "L11", "topic": "Rope", "q": "Q3", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 42, "lesson": "L11", "topic": "正向力", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 43, "lesson": "L11", "topic": "正向力", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 44, "lesson": "L11", "topic": "正向力", "q": "Q4", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 45, "lesson": "L11", "topic": "穩定性", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 46, "lesson": "L11", "topic": "動量+能量守恆問題", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
-   ],
-   "plan": {
-    "學校": "3 題（推到熟、寫到順）",
-    "圖書館": "3 題",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "二",
-   "items": [
-    {"id": 47, "lesson": "L11", "topic": "動量+能量守恆問題", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 48, "lesson": "L11", "topic": "彈性體", "q": "Q1", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 49, "lesson": "L11", "topic": "彈簧", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 15012, "lesson": "L12", "topic": "推導＋習題 PDF", "q": "推導 L12", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 50, "lesson": "L12", "topic": "正向力做功嗎", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
-   ],
-   "plan": {
-    "學校": "3 題（推到熟、寫到順）",
-    "圖書館": "推導 PDF：L12＋1 題",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "三",
-   "items": [
-    {"id": 51, "lesson": "L12", "topic": "相對滑動", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 52, "lesson": "L12", "topic": "子彈問題", "q": "Q2", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 53, "lesson": "L12", "topic": "碰撞", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 54, "lesson": "L12", "topic": "碰撞", "q": "Q5", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 55, "lesson": "L12", "topic": "碰撞", "q": "Q7", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 56, "lesson": "L12", "topic": "碰撞", "q": "Q8", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
-   ],
-   "plan": {
-    "學校": "3 題（推到熟、寫到順）",
-    "圖書館": "3 題",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2026-12-24",
-   "weekday": "四",
-   "items": [
-    {"id": 57, "lesson": "L12", "topic": "多體碰撞", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 58, "lesson": "L12", "topic": "多體碰撞", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 59, "lesson": "L12", "topic": "多體碰撞", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 60, "lesson": "L12", "topic": "多體碰撞", "q": "Q4", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 61, "lesson": "L12", "topic": "恢復係數", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 62, "lesson": "L12", "topic": "恢復係數", "q": "Q2", "diff": "H", "done": false, "doneAt": null, "slot": "圖書館"}
-   ],
-   "plan": {
-    "學校": "3 題（推到熟、寫到順）",
-    "圖書館": "3 題",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2026-12-25",
-   "weekday": "五",
-   "items": [
-    {"id": 15013, "lesson": "L13", "topic": "推導＋習題 PDF", "q": "推導 L13", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 15014, "lesson": "L14", "topic": "推導＋習題 PDF", "q": "推導 L14", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 15015, "lesson": "L15", "topic": "推導＋習題 PDF", "q": "推導 L15", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
-   ],
-   "plan": {
-    "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：L13、L14、L15",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2026-12-26",
-   "weekday": "六",
-   "items": [
-    {"id": 10002, "lesson": "初選歷屆", "topic": "初選 2025", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
-   ],
-   "plan": {
-    "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選 2025",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2026-12-27",
-   "weekday": "日",
-   "items": [
-    {"id": 10102, "lesson": "初選歷屆", "topic": "初選 2025 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
-    {"id": 15016, "lesson": "L16", "topic": "推導＋習題 PDF", "q": "推導 L16", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
-   ],
-   "plan": {
-    "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：L16＋檢討初選 2025",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2026-12-28",
-   "weekday": "一",
-   "items": [
-    {"id": 15017, "lesson": "L17", "topic": "推導＋習題 PDF", "q": "推導 L17", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 104, "lesson": "L17", "topic": "熱機", "q": "Q5", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 106, "lesson": "L17", "topic": "相變/飽和蒸汽壓", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 107, "lesson": "L17", "topic": "相變/飽和蒸汽壓", "q": "Q4", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 108, "lesson": "L17", "topic": "相變/飽和蒸汽壓", "q": "Q5", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"}
-   ],
-   "plan": {
-    "學校": "推導 PDF：L17＋1 題（推到熟、寫到順）",
-    "圖書館": "3 題",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "weekday": "二",
-   "items": [
-    {"id": 15018, "lesson": "L18", "topic": "推導＋習題 PDF", "q": "推導 L18", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 109, "lesson": "L18", "topic": "熵", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 110, "lesson": "L18", "topic": "熵", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 111, "lesson": "L18", "topic": "熵", "q": "Q4", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 112, "lesson": "L18", "topic": "熵", "q": "Q5", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
-   ],
-   "plan": {
-    "學校": "推導 PDF：L18＋1 題（推到熟、寫到順）",
-    "圖書館": "3 題",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2026-12-30",
-   "weekday": "三",
-   "items": [
-    {"id": 113, "lesson": "L18", "topic": "熵", "q": "Q6", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 114, "lesson": "L18", "topic": "熵", "q": "Q7", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 115, "lesson": "L18", "topic": "熵", "q": "Q8", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 116, "lesson": "L18", "topic": "綜合問題", "q": "Q1", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 15019, "lesson": "L19", "topic": "推導＋習題 PDF", "q": "推導 L19", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
-   ],
-   "plan": {
-    "學校": "3 題（推到熟、寫到順）",
-    "圖書館": "推導 PDF：L19＋1 題",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "weekday": "四",
-   "items": [
-    {"id": 117, "lesson": "L19", "topic": "角動量", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 118, "lesson": "L19", "topic": "角動量", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 119, "lesson": "L19", "topic": "滑輪", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 120, "lesson": "L19", "topic": "滑輪", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 121, "lesson": "L19", "topic": "滑輪", "q": "Q4", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 122, "lesson": "L19", "topic": "滑輪", "q": "Q9", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"}
-   ],
-   "plan": {
-    "學校": "3 題（推到熟、寫到順）",
-    "圖書館": "3 題",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
    "date": "2027-01-01",
    "weekday": "五",
    "items": [
-    {"id": 123, "lesson": "L19", "topic": "滑輪", "q": "Q10", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 124, "lesson": "L19", "topic": "Capstan equation", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 125, "lesson": "L19", "topic": "Capstan equation", "q": "Q3", "diff": "H", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 15020, "lesson": "L20", "topic": "推導＋習題 PDF", "q": "推導 L20", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 126, "lesson": "L20", "topic": "SHM 基礎", "q": "Q4", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
+    {"id": 40, "lesson": "L10", "topic": "擺跟釘子", "q": "Q3", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 41, "lesson": "L11", "topic": "Rope", "q": "Q3", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 42, "lesson": "L11", "topic": "正向力", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 43, "lesson": "L11", "topic": "正向力", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 44, "lesson": "L11", "topic": "正向力", "q": "Q4", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 45, "lesson": "L11", "topic": "穩定性", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：L20＋4 題",
+    "圖書館": "6 題",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -784,11 +754,11 @@
    "date": "2027-01-02",
    "weekday": "六",
    "items": [
-    {"id": 10003, "lesson": "初選歷屆", "topic": "初選 2024", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
+    {"id": 10002, "lesson": "初選歷屆", "topic": "初選 2025", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選 2024",
+    "圖書館": "計時作答：初選 2025",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -807,6 +777,144 @@
    "date": "2027-01-04",
    "weekday": "一",
    "items": [
+    {"id": 46, "lesson": "L11", "topic": "動量+能量守恆問題", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 47, "lesson": "L11", "topic": "動量+能量守恆問題", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 48, "lesson": "L11", "topic": "彈性體", "q": "Q1", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 49, "lesson": "L11", "topic": "彈簧", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 50, "lesson": "L12", "topic": "正向力做功嗎", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 51, "lesson": "L12", "topic": "相對滑動", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
+   ],
+   "plan": {
+    "學校": "3 題（推到熟、寫到順）",
+    "圖書館": "3 題",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "二",
+   "items": [
+    {"id": 52, "lesson": "L12", "topic": "子彈問題", "q": "Q2", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 53, "lesson": "L12", "topic": "碰撞", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 54, "lesson": "L12", "topic": "碰撞", "q": "Q5", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 55, "lesson": "L12", "topic": "碰撞", "q": "Q7", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 56, "lesson": "L12", "topic": "碰撞", "q": "Q8", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 57, "lesson": "L12", "topic": "多體碰撞", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
+   ],
+   "plan": {
+    "學校": "3 題（推到熟、寫到順）",
+    "圖書館": "3 題",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "三",
+   "items": [
+    {"id": 58, "lesson": "L12", "topic": "多體碰撞", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 59, "lesson": "L12", "topic": "多體碰撞", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 60, "lesson": "L12", "topic": "多體碰撞", "q": "Q4", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 61, "lesson": "L12", "topic": "恢復係數", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 62, "lesson": "L12", "topic": "恢復係數", "q": "Q2", "diff": "H", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 104, "lesson": "L17", "topic": "熱機", "q": "Q5", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"}
+   ],
+   "plan": {
+    "學校": "3 題（推到熟、寫到順）",
+    "圖書館": "3 題",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "四",
+   "items": [
+    {"id": 106, "lesson": "L17", "topic": "相變/飽和蒸汽壓", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 107, "lesson": "L17", "topic": "相變/飽和蒸汽壓", "q": "Q4", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 108, "lesson": "L17", "topic": "相變/飽和蒸汽壓", "q": "Q5", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 109, "lesson": "L18", "topic": "熵", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 110, "lesson": "L18", "topic": "熵", "q": "Q3", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 111, "lesson": "L18", "topic": "熵", "q": "Q4", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"}
+   ],
+   "plan": {
+    "學校": "3 題（推到熟、寫到順）",
+    "圖書館": "3 題",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "weekday": "五",
+   "items": [
+    {"id": 112, "lesson": "L18", "topic": "熵", "q": "Q5", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 113, "lesson": "L18", "topic": "熵", "q": "Q6", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 114, "lesson": "L18", "topic": "熵", "q": "Q7", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 115, "lesson": "L18", "topic": "熵", "q": "Q8", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 116, "lesson": "L18", "topic": "綜合問題", "q": "Q1", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 117, "lesson": "L19", "topic": "角動量", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
+   ],
+   "plan": {
+    "學校": "3 題（推到熟、寫到順）",
+    "圖書館": "3 題",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "weekday": "六",
+   "items": [
+    {"id": 10003, "lesson": "初選歷屆", "topic": "初選 2024", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
+   ],
+   "plan": {
+    "學校": "週末／假日：推導和題目併進圖書館",
+    "圖書館": "計時作答：初選 2024",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2027-01-10",
+   "weekday": "日",
+   "items": [
+    {"id": 10102, "lesson": "初選歷屆", "topic": "初選 2025 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10103, "lesson": "初選歷屆", "topic": "初選 2024 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 118, "lesson": "L19", "topic": "角動量", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 119, "lesson": "L19", "topic": "滑輪", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 120, "lesson": "L19", "topic": "滑輪", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
+   ],
+   "plan": {
+    "學校": "週末／假日：推導和題目併進圖書館",
+    "圖書館": "3 題＋檢討初選 2025＋檢討初選 2024",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2027-01-11",
+   "weekday": "一",
+   "items": [
+    {"id": 121, "lesson": "L19", "topic": "滑輪", "q": "Q4", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 122, "lesson": "L19", "topic": "滑輪", "q": "Q9", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 123, "lesson": "L19", "topic": "滑輪", "q": "Q10", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 124, "lesson": "L19", "topic": "Capstan equation", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 125, "lesson": "L19", "topic": "Capstan equation", "q": "Q3", "diff": "H", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 126, "lesson": "L20", "topic": "SHM 基礎", "q": "Q4", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
+   ],
+   "plan": {
+    "學校": "3 題（推到熟、寫到順）",
+    "圖書館": "3 題",
+    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
+    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
+   }
+  },
+  {
+   "date": "2027-01-12",
+   "weekday": "二",
+   "items": [
     {"id": 127, "lesson": "L20", "topic": "SHM 基礎", "q": "Q5", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
     {"id": 128, "lesson": "L20", "topic": "SHM 基礎", "q": "Q6", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
     {"id": 129, "lesson": "L20", "topic": "鉛直SHM", "q": "Q3", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
@@ -822,8 +930,8 @@
    }
   },
   {
-   "date": "2027-01-05",
-   "weekday": "二",
+   "date": "2027-01-13",
+   "weekday": "三",
    "items": [
     {"id": 133, "lesson": "L20", "topic": "熱力+SHM", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
     {"id": 134, "lesson": "L20", "topic": "熱力+SHM", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
@@ -840,49 +948,33 @@
    }
   },
   {
-   "date": "2027-01-06",
-   "weekday": "三",
+   "date": "2027-01-14",
+   "weekday": "四",
    "items": [
     {"id": 139, "lesson": "L20", "topic": "綜合問題", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
     {"id": 140, "lesson": "L20", "topic": "綜合問題", "q": "Q3", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
     {"id": 141, "lesson": "L20", "topic": "綜合問題", "q": "Q4", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
     {"id": 142, "lesson": "L20", "topic": "綜合問題", "q": "Q5", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 143, "lesson": "L20", "topic": "綜合問題", "q": "Q7", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"}
+    {"id": 143, "lesson": "L20", "topic": "綜合問題", "q": "Q7", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 144, "lesson": "L21", "topic": "平移非慣性系", "q": "Q1", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "3 題（推到熟、寫到順）",
-    "圖書館": "2 題",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2027-01-07",
-   "weekday": "四",
-   "items": [
-    {"id": 15021, "lesson": "L21", "topic": "推導＋習題 PDF", "q": "推導 L21", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 144, "lesson": "L21", "topic": "平移非慣性系", "q": "Q1", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 145, "lesson": "L21", "topic": "平移非慣性系", "q": "Q4", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 146, "lesson": "L21", "topic": "平移非慣性系", "q": "Q5", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 147, "lesson": "L21", "topic": "平移非慣性系", "q": "Q6", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"}
-   ],
-   "plan": {
-    "學校": "推導 PDF：L21＋1 題（推到熟、寫到順）",
     "圖書館": "3 題",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
   },
   {
-   "date": "2027-01-08",
+   "date": "2027-01-15",
    "weekday": "五",
    "items": [
-    {"id": 148, "lesson": "L21", "topic": "平移非慣性系", "q": "Q7", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 149, "lesson": "L21", "topic": "雙振子", "q": "Q5", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 150, "lesson": "L21", "topic": "雙振子", "q": "Q6", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 151, "lesson": "L21", "topic": "雙振子", "q": "Q7", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 152, "lesson": "L21", "topic": "雙振子", "q": "Q8", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 153, "lesson": "L21", "topic": "雙振子", "q": "Q9", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"}
+    {"id": 145, "lesson": "L21", "topic": "平移非慣性系", "q": "Q4", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 146, "lesson": "L21", "topic": "平移非慣性系", "q": "Q5", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 147, "lesson": "L21", "topic": "平移非慣性系", "q": "Q6", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
+    {"id": 148, "lesson": "L21", "topic": "平移非慣性系", "q": "Q7", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 149, "lesson": "L21", "topic": "雙振子", "q": "Q5", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 150, "lesson": "L21", "topic": "雙振子", "q": "Q6", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "3 題（推到熟、寫到順）",
@@ -892,7 +984,7 @@
    }
   },
   {
-   "date": "2027-01-09",
+   "date": "2027-01-16",
    "weekday": "六",
    "items": [
     {"id": 10004, "lesson": "初選歷屆", "topic": "初選 2023", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
@@ -905,131 +997,17 @@
    }
   },
   {
-   "date": "2027-01-10",
-   "weekday": "日",
-   "items": [
-    {"id": 10103, "lesson": "初選歷屆", "topic": "初選 2024 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
-    {"id": 10104, "lesson": "初選歷屆", "topic": "初選 2023 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
-    {"id": 154, "lesson": "L21", "topic": "雙振子", "q": "Q10", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 15022, "lesson": "L22", "topic": "推導＋習題 PDF", "q": "推導 L22", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
-   ],
-   "plan": {
-    "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：L22＋1 題＋檢討初選 2024＋檢討初選 2023",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2027-01-11",
-   "weekday": "一",
-   "items": [
-    {"id": 155, "lesson": "L22", "topic": "摩擦力+彈簧", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 156, "lesson": "L22", "topic": "摩擦力+彈簧", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 157, "lesson": "L22", "topic": "摩擦力+彈簧", "q": "Q3", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 158, "lesson": "L22", "topic": "相對滑動", "q": "Q2", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 159, "lesson": "L22", "topic": "相對滑動", "q": "Q3", "diff": "H", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 160, "lesson": "L22", "topic": "相對滑動", "q": "Q4", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"}
-   ],
-   "plan": {
-    "學校": "3 題（推到熟、寫到順）",
-    "圖書館": "3 題",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2027-01-12",
-   "weekday": "二",
-   "items": [
-    {"id": 161, "lesson": "L22", "topic": "妙用慣性系", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 162, "lesson": "L22", "topic": "妙用慣性系", "q": "Q2", "diff": "M", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 163, "lesson": "L22", "topic": "妙用慣性系", "q": "Q4", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 164, "lesson": "L22", "topic": "妙用慣性系", "q": "Q5", "diff": "H", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 165, "lesson": "L22", "topic": "離心力", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 166, "lesson": "L22", "topic": "科氏力", "q": "Q3", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"}
-   ],
-   "plan": {
-    "學校": "3 題（推到熟、寫到順）",
-    "圖書館": "3 題",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2027-01-13",
-   "weekday": "三",
-   "items": [
-    {"id": 167, "lesson": "L22", "topic": "離心位能", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "學校"},
-    {"id": 15023, "lesson": "L23", "topic": "推導＋習題 PDF", "q": "推導 L23", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 168, "lesson": "L23", "topic": "強迫振盪", "q": "Q2", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
-    {"id": 15123, "lesson": "二期LEC23", "topic": "推導＋習題 PDF", "q": "推導 LEC23", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
-   ],
-   "plan": {
-    "學校": "推導 PDF：L23＋1 題（推到熟、寫到順）",
-    "圖書館": "推導 PDF：LEC23＋1 題",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2027-01-14",
-   "weekday": "四",
-   "items": [
-    {"id": 1001, "lesson": "二期LEC23", "topic": "剛體的動能", "q": "P01", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "學校"},
-    {"id": 1002, "lesson": "二期LEC23", "topic": "剛體的動能", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "學校"},
-    {"id": 1003, "lesson": "二期LEC23", "topic": "剛體的動能", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "學校"},
-    {"id": 1004, "lesson": "二期LEC23", "topic": "剛體的動能", "q": "P04", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1005, "lesson": "二期LEC23", "topic": "剛體的動能", "q": "P05", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
-   ],
-   "plan": {
-    "學校": "3 題（推到熟、寫到順）",
-    "圖書館": "2 題",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2027-01-15",
-   "weekday": "五",
-   "items": [
-    {"id": 15124, "lesson": "二期LEC24", "topic": "推導＋習題 PDF", "q": "推導 LEC24", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 1006, "lesson": "二期LEC24", "topic": "剛體「力學」", "q": "P01", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "學校"},
-    {"id": 1007, "lesson": "二期LEC24", "topic": "剛體「力學」", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1008, "lesson": "二期LEC24", "topic": "剛體「力學」", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
-    {"id": 1009, "lesson": "二期LEC24", "topic": "剛體「力學」", "q": "P04", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"}
-   ],
-   "plan": {
-    "學校": "推導 PDF：LEC24＋1 題（推到熟、寫到順）",
-    "圖書館": "3 題",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
-   "date": "2027-01-16",
-   "weekday": "六",
-   "items": [
-    {"id": 10005, "lesson": "初選歷屆", "topic": "初選 2022", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
-   ],
-   "plan": {
-    "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選 2022",
-    "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
-    "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
-   }
-  },
-  {
    "date": "2027-01-17",
    "weekday": "日",
    "items": [
-    {"id": 10105, "lesson": "初選歷屆", "topic": "初選 2022 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
-    {"id": 1010, "lesson": "二期LEC24", "topic": "剛體「力學」", "q": "P05", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1011, "lesson": "二期LEC24", "topic": "剛體「力學」", "q": "P06", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"}
+    {"id": 10104, "lesson": "初選歷屆", "topic": "初選 2023 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 151, "lesson": "L21", "topic": "雙振子", "q": "Q7", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 152, "lesson": "L21", "topic": "雙振子", "q": "Q8", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 153, "lesson": "L21", "topic": "雙振子", "q": "Q9", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "2 題＋檢討初選 2022",
+    "圖書館": "3 題＋檢討初選 2023",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1038,11 +1016,12 @@
    "date": "2027-01-18",
    "weekday": "一",
    "items": [
-    {"id": 15125, "lesson": "二期LEC25", "topic": "推導＋習題 PDF", "q": "推導 LEC25", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+    {"id": 154, "lesson": "L21", "topic": "雙振子", "q": "Q10", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 155, "lesson": "L22", "topic": "摩擦力+彈簧", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "期末考週（日期為假設，請以學校行事曆為準）：先顧考試",
-    "圖書館": "推導 PDF：LEC25",
+    "圖書館": "2 題",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1051,8 +1030,8 @@
    "date": "2027-01-19",
    "weekday": "二",
    "items": [
-    {"id": 1012, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P01", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1013, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
+    {"id": 156, "lesson": "L22", "topic": "摩擦力+彈簧", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 157, "lesson": "L22", "topic": "摩擦力+彈簧", "q": "Q3", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "期末考週（日期為假設，請以學校行事曆為準）：先顧考試",
@@ -1065,8 +1044,8 @@
    "date": "2027-01-20",
    "weekday": "三",
    "items": [
-    {"id": 1014, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1015, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P04", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
+    {"id": 158, "lesson": "L22", "topic": "相對滑動", "q": "Q2", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 159, "lesson": "L22", "topic": "相對滑動", "q": "Q3", "diff": "H", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "期末考週（日期為假設，請以學校行事曆為準）：先顧考試",
@@ -1079,15 +1058,16 @@
    "date": "2027-01-21",
    "weekday": "四",
    "items": [
-    {"id": 1016, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P05", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1017, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P06", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
-    {"id": 1018, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P08", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1019, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P09", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 15126, "lesson": "二期LEC26", "topic": "推導＋習題 PDF", "q": "推導 LEC26", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+    {"id": 160, "lesson": "L22", "topic": "相對滑動", "q": "Q4", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 161, "lesson": "L22", "topic": "妙用慣性系", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 162, "lesson": "L22", "topic": "妙用慣性系", "q": "Q2", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 163, "lesson": "L22", "topic": "妙用慣性系", "q": "Q4", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 164, "lesson": "L22", "topic": "妙用慣性系", "q": "Q5", "diff": "H", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 165, "lesson": "L22", "topic": "離心力", "q": "Q2", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：LEC26＋4 題",
+    "圖書館": "6 題",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1096,12 +1076,12 @@
    "date": "2027-01-22",
    "weekday": "五",
    "items": [
-    {"id": 1020, "lesson": "二期LEC26", "topic": "純滾動", "q": "P01", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
-    {"id": 1021, "lesson": "二期LEC26", "topic": "純滾動", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
-    {"id": 1022, "lesson": "二期LEC26", "topic": "純滾動", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
-    {"id": 1023, "lesson": "二期LEC26", "topic": "純滾動", "q": "P04", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1024, "lesson": "二期LEC26", "topic": "純滾動", "q": "P05", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1025, "lesson": "二期LEC26", "topic": "純滾動", "q": "P10", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
+    {"id": 166, "lesson": "L22", "topic": "科氏力", "q": "Q3", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 167, "lesson": "L22", "topic": "離心位能", "q": "Q1", "diff": "E", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 168, "lesson": "L23", "topic": "強迫振盪", "q": "Q2", "diff": "M", "done": false, "doneAt": null, "slot": "圖書館"},
+    {"id": 1001, "lesson": "二期LEC23", "topic": "剛體的動能", "q": "P01", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1002, "lesson": "二期LEC23", "topic": "剛體的動能", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1003, "lesson": "二期LEC23", "topic": "剛體的動能", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
@@ -1114,11 +1094,11 @@
    "date": "2027-01-23",
    "weekday": "六",
    "items": [
-    {"id": 10006, "lesson": "初選歷屆", "topic": "初選 2021", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
+    {"id": 10005, "lesson": "初選歷屆", "topic": "初選 2022", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選 2021",
+    "圖書館": "計時作答：初選 2022",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1127,13 +1107,14 @@
    "date": "2027-01-24",
    "weekday": "日",
    "items": [
-    {"id": 10106, "lesson": "初選歷屆", "topic": "初選 2021 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
-    {"id": 1100, "lesson": "二期LEC26", "topic": "純滾動", "q": "P09", "diff": "M", "done": false, "doneAt": null, "note": "建議（放在「剛體問題」節）", "slot": "圖書館"},
-    {"id": 15127, "lesson": "二期LEC27", "topic": "推導＋習題 PDF", "q": "推導 LEC27", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+    {"id": 10105, "lesson": "初選歷屆", "topic": "初選 2022 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 1004, "lesson": "二期LEC23", "topic": "剛體的動能", "q": "P04", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1005, "lesson": "二期LEC23", "topic": "剛體的動能", "q": "P05", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1006, "lesson": "二期LEC24", "topic": "剛體「力學」", "q": "P01", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：LEC27＋1 題＋檢討初選 2021",
+    "圖書館": "3 題＋檢討初選 2022",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1142,12 +1123,12 @@
    "date": "2027-01-25",
    "weekday": "一",
    "items": [
-    {"id": 1026, "lesson": "二期LEC27", "topic": "籃球落地往哪裡跑", "q": "P01", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
-    {"id": 1027, "lesson": "二期LEC27", "topic": "籃球落地往哪裡跑", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1028, "lesson": "二期LEC27", "topic": "籃球落地往哪裡跑", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1029, "lesson": "二期LEC27", "topic": "籃球落地往哪裡跑", "q": "P04", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
-    {"id": 1030, "lesson": "二期LEC27", "topic": "籃球落地往哪裡跑", "q": "P05", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
-    {"id": 1031, "lesson": "二期LEC27", "topic": "籃球落地往哪裡跑", "q": "P06", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"}
+    {"id": 1007, "lesson": "二期LEC24", "topic": "剛體「力學」", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1008, "lesson": "二期LEC24", "topic": "剛體「力學」", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
+    {"id": 1009, "lesson": "二期LEC24", "topic": "剛體「力學」", "q": "P04", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
+    {"id": 1010, "lesson": "二期LEC24", "topic": "剛體「力學」", "q": "P05", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1011, "lesson": "二期LEC24", "topic": "剛體「力學」", "q": "P06", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
+    {"id": 1012, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P01", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
@@ -1160,13 +1141,16 @@
    "date": "2027-01-26",
    "weekday": "二",
    "items": [
-    {"id": 15128, "lesson": "二期LEC28", "topic": "推導＋習題 PDF", "q": "推導 LEC28", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 15129, "lesson": "二期LEC29", "topic": "推導＋習題 PDF", "q": "推導 LEC29", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 15130, "lesson": "二期LEC30", "topic": "推導＋習題 PDF", "q": "推導 LEC30", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+    {"id": 1013, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1014, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1015, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P04", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1016, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P05", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1017, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P06", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
+    {"id": 1018, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P08", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：LEC28、LEC29、LEC30",
+    "圖書館": "6 題",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1175,13 +1159,16 @@
    "date": "2027-01-27",
    "weekday": "三",
    "items": [
-    {"id": 15131, "lesson": "二期LEC31", "topic": "推導＋習題 PDF", "q": "推導 LEC31", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 15132, "lesson": "二期LEC32", "topic": "推導＋習題 PDF", "q": "推導 LEC32", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 15133, "lesson": "二期LEC33", "topic": "推導＋習題 PDF", "q": "推導 LEC33", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+    {"id": 1019, "lesson": "二期LEC25", "topic": "固定軸問題", "q": "P09", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1020, "lesson": "二期LEC26", "topic": "純滾動", "q": "P01", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
+    {"id": 1021, "lesson": "二期LEC26", "topic": "純滾動", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
+    {"id": 1022, "lesson": "二期LEC26", "topic": "純滾動", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
+    {"id": 1023, "lesson": "二期LEC26", "topic": "純滾動", "q": "P04", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1024, "lesson": "二期LEC26", "topic": "純滾動", "q": "P05", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：LEC31、LEC32、LEC33",
+    "圖書館": "6 題",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1190,15 +1177,16 @@
    "date": "2027-01-28",
    "weekday": "四",
    "items": [
-    {"id": 15134, "lesson": "二期LEC34", "topic": "推導＋習題 PDF", "q": "推導 LEC34", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
-    {"id": 1032, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P01", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
-    {"id": 1033, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
-    {"id": 1034, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
-    {"id": 1035, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P04", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"}
+    {"id": 1025, "lesson": "二期LEC26", "topic": "純滾動", "q": "P10", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1100, "lesson": "二期LEC26", "topic": "純滾動", "q": "P09", "diff": "M", "done": false, "doneAt": null, "note": "建議（放在「剛體問題」節）", "slot": "圖書館"},
+    {"id": 1026, "lesson": "二期LEC27", "topic": "籃球落地往哪裡跑", "q": "P01", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
+    {"id": 1027, "lesson": "二期LEC27", "topic": "籃球落地往哪裡跑", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1028, "lesson": "二期LEC27", "topic": "籃球落地往哪裡跑", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1029, "lesson": "二期LEC27", "topic": "籃球落地往哪裡跑", "q": "P04", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：LEC34＋4 題",
+    "圖書館": "6 題",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1207,15 +1195,16 @@
    "date": "2027-01-29",
    "weekday": "五",
    "items": [
-    {"id": 1036, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P06", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1037, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P07", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1038, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P08", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1039, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P09", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 15135, "lesson": "二期LEC35", "topic": "推導＋習題 PDF", "q": "推導 LEC35", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+    {"id": 1030, "lesson": "二期LEC27", "topic": "籃球落地往哪裡跑", "q": "P05", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
+    {"id": 1031, "lesson": "二期LEC27", "topic": "籃球落地往哪裡跑", "q": "P06", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
+    {"id": 1032, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P01", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
+    {"id": 1033, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
+    {"id": 1034, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
+    {"id": 1035, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P04", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：LEC35＋4 題",
+    "圖書館": "6 題",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1224,11 +1213,11 @@
    "date": "2027-01-30",
    "weekday": "六",
    "items": [
-    {"id": 10007, "lesson": "初選歷屆", "topic": "初選 2020", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
+    {"id": 10006, "lesson": "初選歷屆", "topic": "初選 2021", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選 2020",
+    "圖書館": "計時作答：初選 2021",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1237,14 +1226,14 @@
    "date": "2027-01-31",
    "weekday": "日",
    "items": [
-    {"id": 10107, "lesson": "初選歷屆", "topic": "初選 2020 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
-    {"id": 1040, "lesson": "二期LEC35", "topic": "表面張力（第五個月）", "q": "P01", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1041, "lesson": "二期LEC35", "topic": "表面張力（第五個月）", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1042, "lesson": "二期LEC35", "topic": "表面張力（第五個月）", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
+    {"id": 10106, "lesson": "初選歷屆", "topic": "初選 2021 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 1036, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P06", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1037, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P07", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1038, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P08", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
-    "圖書館": "3 題＋檢討初選 2020",
+    "圖書館": "3 題＋檢討初選 2021",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1253,12 +1242,12 @@
    "date": "2027-02-01",
    "weekday": "一",
    "items": [
+    {"id": 1039, "lesson": "二期LEC34", "topic": "流體（第五個月）", "q": "P09", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1040, "lesson": "二期LEC35", "topic": "表面張力（第五個月）", "q": "P01", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1041, "lesson": "二期LEC35", "topic": "表面張力（第五個月）", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1042, "lesson": "二期LEC35", "topic": "表面張力（第五個月）", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
     {"id": 1043, "lesson": "二期LEC35", "topic": "表面張力（第五個月）", "q": "P04", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
-    {"id": 1044, "lesson": "二期LEC35", "topic": "表面張力（第五個月）", "q": "P05", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1045, "lesson": "二期LEC35", "topic": "表面張力（第五個月）", "q": "P07", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1046, "lesson": "二期LEC35", "topic": "表面張力（第五個月）", "q": "P08", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1047, "lesson": "二期LEC35", "topic": "能不能站在水上", "q": "P01", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1048, "lesson": "二期LEC35", "topic": "能不能站在水上", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
+    {"id": 1044, "lesson": "二期LEC35", "topic": "表面張力（第五個月）", "q": "P05", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
@@ -1271,12 +1260,12 @@
    "date": "2027-02-02",
    "weekday": "二",
    "items": [
+    {"id": 1045, "lesson": "二期LEC35", "topic": "表面張力（第五個月）", "q": "P07", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1046, "lesson": "二期LEC35", "topic": "表面張力（第五個月）", "q": "P08", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1047, "lesson": "二期LEC35", "topic": "能不能站在水上", "q": "P01", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1048, "lesson": "二期LEC35", "topic": "能不能站在水上", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
     {"id": 1049, "lesson": "二期LEC35", "topic": "能不能站在水上", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1050, "lesson": "二期LEC35", "topic": "能不能站在水上", "q": "P05", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1051, "lesson": "二期LEC35", "topic": "能不能站在水上", "q": "P06", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1052, "lesson": "二期LEC35", "topic": "能不能站在水上", "q": "P07", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1053, "lesson": "二期LEC35", "topic": "能不能站在水上", "q": "P08", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1054, "lesson": "二期LEC35", "topic": "能不能站在水上", "q": "P09", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
+    {"id": 1050, "lesson": "二期LEC35", "topic": "能不能站在水上", "q": "P05", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
@@ -1289,15 +1278,16 @@
    "date": "2027-02-03",
    "weekday": "三",
    "items": [
-    {"id": 15136, "lesson": "二期LEC36", "topic": "推導＋習題 PDF", "q": "推導 LEC36", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
+    {"id": 1051, "lesson": "二期LEC35", "topic": "能不能站在水上", "q": "P06", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1052, "lesson": "二期LEC35", "topic": "能不能站在水上", "q": "P07", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1053, "lesson": "二期LEC35", "topic": "能不能站在水上", "q": "P08", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1054, "lesson": "二期LEC35", "topic": "能不能站在水上", "q": "P09", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
     {"id": 1055, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P01", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1056, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1057, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1058, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P04", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
+    {"id": 1056, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：LEC36＋4 題",
+    "圖書館": "6 題",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1306,12 +1296,12 @@
    "date": "2027-02-04",
    "weekday": "四",
    "items": [
+    {"id": 1057, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1058, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P04", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
     {"id": 1059, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P05", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
     {"id": 1060, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P06", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
     {"id": 1061, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P07", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1062, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P08", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1063, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P09", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1064, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P10", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
+    {"id": 1062, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P08", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
@@ -1350,15 +1340,16 @@
    "date": "2027-02-08",
    "weekday": "一",
    "items": [
+    {"id": 1063, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P09", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1064, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P10", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
     {"id": 1065, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P11", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
     {"id": 1066, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P12", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
     {"id": 1067, "lesson": "二期LEC36", "topic": "如何設計一台風車", "q": "P14", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 15137, "lesson": "二期LEC37", "topic": "推導＋習題 PDF", "q": "推導 LEC37", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
     {"id": 1068, "lesson": "二期LEC37", "topic": "血壓和心臟", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：LEC37＋4 題",
+    "圖書館": "6 題",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1389,11 +1380,12 @@
     {"id": 1076, "lesson": "二期LEC37", "topic": "血壓和心臟", "q": "P10", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
     {"id": 1077, "lesson": "二期LEC37", "topic": "血壓和心臟", "q": "P11", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
     {"id": 1078, "lesson": "二期LEC37", "topic": "血壓和心臟", "q": "P12", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 15138, "lesson": "二期LEC38", "topic": "推導＋習題 PDF", "q": "推導 LEC38", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
+    {"id": 1079, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P01", "diff": "H", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1080, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：LEC38＋4 題",
+    "圖書館": "6 題",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1402,12 +1394,12 @@
    "date": "2027-02-11",
    "weekday": "四",
    "items": [
-    {"id": 1079, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P01", "diff": "H", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1080, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P02", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
     {"id": 1081, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P03", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
     {"id": 1082, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P04", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
     {"id": 1083, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P05", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1084, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P06", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
+    {"id": 1084, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P06", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1085, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P07", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1086, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P08", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
@@ -1420,12 +1412,12 @@
    "date": "2027-02-12",
    "weekday": "五",
    "items": [
-    {"id": 1085, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P07", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1086, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P08", "diff": "E", "done": false, "doneAt": null, "note": "建議（Easy）", "slot": "圖書館"},
     {"id": 1087, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P09", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
     {"id": 1088, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P10", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
     {"id": 1089, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P13", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1090, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P14", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
+    {"id": 1090, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P14", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1091, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P15", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1092, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P16", "diff": "H", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
@@ -1438,11 +1430,11 @@
    "date": "2027-02-13",
    "weekday": "六",
    "items": [
-    {"id": 10008, "lesson": "初選歷屆", "topic": "初選 2019", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
+    {"id": 10007, "lesson": "初選歷屆", "topic": "初選 2020", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選 2019",
+    "圖書館": "計時作答：初選 2020",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1451,14 +1443,14 @@
    "date": "2027-02-14",
    "weekday": "日",
    "items": [
-    {"id": 10108, "lesson": "初選歷屆", "topic": "初選 2019 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
-    {"id": 1091, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P15", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1092, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P16", "diff": "H", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1093, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P20", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
+    {"id": 10107, "lesson": "初選歷屆", "topic": "初選 2020 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 1093, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P20", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1094, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P21", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1095, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P22", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "寒假：推導和題目併進圖書館",
-    "圖書館": "3 題＋檢討初選 2019",
+    "圖書館": "3 題＋檢討初選 2020",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1467,16 +1459,14 @@
    "date": "2027-02-15",
    "weekday": "一",
    "items": [
-    {"id": 1094, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P21", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "學校"},
-    {"id": 1095, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P22", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "學校"},
     {"id": 1096, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P23", "diff": "E", "done": false, "doneAt": null, "note": "必做", "slot": "學校"},
-    {"id": 1097, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P26", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
-    {"id": 1098, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P28", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"},
+    {"id": 1097, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P26", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "學校"},
+    {"id": 1098, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P28", "diff": "M", "done": false, "doneAt": null, "note": "必做", "slot": "學校"},
     {"id": 1099, "lesson": "二期LEC38", "topic": "如何製造液態氮氣", "q": "P30", "diff": "H", "done": false, "doneAt": null, "note": "必做", "slot": "圖書館"}
    ],
    "plan": {
     "學校": "3 題（推到熟、寫到順）",
-    "圖書館": "3 題",
+    "圖書館": "1 題",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1546,11 +1536,11 @@
    "date": "2027-02-20",
    "weekday": "六",
    "items": [
-    {"id": 10009, "lesson": "初選歷屆", "topic": "初選 2018", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
+    {"id": 10008, "lesson": "初選歷屆", "topic": "初選 2019", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選 2018",
+    "圖書館": "計時作答：初選 2019",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1559,13 +1549,13 @@
    "date": "2027-02-21",
    "weekday": "日",
    "items": [
-    {"id": 10109, "lesson": "初選歷屆", "topic": "初選 2018 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10108, "lesson": "初選歷屆", "topic": "初選 2019 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 7009, "lesson": "三期第2部", "topic": "第三期第九題", "q": "三期習題 #9", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
     {"id": 7010, "lesson": "三期第2部", "topic": "第三期第十題", "q": "三期習題 #10", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "2 題＋檢討初選 2018",
+    "圖書館": "2 題＋檢討初選 2019",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1654,11 +1644,11 @@
    "date": "2027-02-27",
    "weekday": "六",
    "items": [
-    {"id": 10010, "lesson": "初選歷屆", "topic": "初選 2017", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
+    {"id": 10009, "lesson": "初選歷屆", "topic": "初選 2018", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選 2017",
+    "圖書館": "計時作答：初選 2018",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1667,13 +1657,13 @@
    "date": "2027-02-28",
    "weekday": "日",
    "items": [
-    {"id": 10110, "lesson": "初選歷屆", "topic": "初選 2017 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10109, "lesson": "初選歷屆", "topic": "初選 2018 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 15306, "lesson": "三期第6部", "topic": "推導＋習題 PDF", "q": "推導 三期第6部", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
     {"id": 7025, "lesson": "三期第6部", "topic": "第三期第二十五題", "q": "三期習題 #25", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：三期第6部＋1 題＋檢討初選 2017",
+    "圖書館": "推導 PDF：三期第6部＋1 題＋檢討初選 2018",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1764,11 +1754,11 @@
    "date": "2027-03-06",
    "weekday": "六",
    "items": [
-    {"id": 10011, "lesson": "初選歷屆", "topic": "初選 2016", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
+    {"id": 10010, "lesson": "初選歷屆", "topic": "初選 2017", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選 2016",
+    "圖書館": "計時作答：初選 2017",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1866,11 +1856,11 @@
    "date": "2027-03-13",
    "weekday": "六",
    "items": [
-    {"id": 10012, "lesson": "初選歷屆", "topic": "初選 2015", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
+    {"id": 10011, "lesson": "初選歷屆", "topic": "初選 2016", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選 2015",
+    "圖書館": "計時作答：初選 2016",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1879,14 +1869,14 @@
    "date": "2027-03-14",
    "weekday": "日",
    "items": [
+    {"id": 10110, "lesson": "初選歷屆", "topic": "初選 2017 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 10111, "lesson": "初選歷屆", "topic": "初選 2016 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
-    {"id": 10112, "lesson": "初選歷屆", "topic": "初選 2015 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 15313, "lesson": "三期第13部", "topic": "推導＋習題 PDF", "q": "推導 三期第13部", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
     {"id": 7053, "lesson": "三期第13部", "topic": "第三期第五十三題", "q": "三期習題 #53", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：三期第13部＋1 題＋檢討初選 2016＋檢討初選 2015",
+    "圖書館": "推導 PDF：三期第13部＋1 題＋檢討初選 2017＋檢討初選 2016",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1976,11 +1966,11 @@
    "date": "2027-03-20",
    "weekday": "六",
    "items": [
-    {"id": 10013, "lesson": "初選歷屆", "topic": "初選 2014", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
+    {"id": 10012, "lesson": "初選歷屆", "topic": "初選 2015", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選 2014",
+    "圖書館": "計時作答：初選 2015",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -1989,13 +1979,13 @@
    "date": "2027-03-21",
    "weekday": "日",
    "items": [
-    {"id": 10113, "lesson": "初選歷屆", "topic": "初選 2014 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10112, "lesson": "初選歷屆", "topic": "初選 2015 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 15317, "lesson": "三期第17部", "topic": "推導＋習題 PDF", "q": "推導 三期第17部", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"},
     {"id": 7069, "lesson": "三期第17部", "topic": "第三期第六十九題", "q": "三期習題 #69", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：三期第17部＋1 題＋檢討初選 2014",
+    "圖書館": "推導 PDF：三期第17部＋1 題＋檢討初選 2015",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2083,11 +2073,11 @@
    "date": "2027-03-27",
    "weekday": "六",
    "items": [
-    {"id": 10014, "lesson": "初選歷屆", "topic": "初選 2013", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
+    {"id": 10013, "lesson": "初選歷屆", "topic": "初選 2014", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選 2013",
+    "圖書館": "計時作答：初選 2014",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2096,14 +2086,14 @@
    "date": "2027-03-28",
    "weekday": "日",
    "items": [
-    {"id": 10114, "lesson": "初選歷屆", "topic": "初選 2013 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10113, "lesson": "初選歷屆", "topic": "初選 2014 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 7082, "lesson": "三期第20部", "topic": "第三期第八十二題", "q": "三期習題 #82", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
     {"id": 7083, "lesson": "三期第20部", "topic": "第三期第八十三題", "q": "三期習題 #83", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
     {"id": 7084, "lesson": "三期第20部", "topic": "第三期第八十四題", "q": "三期習題 #84", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "3 題＋檢討初選 2013",
+    "圖書館": "3 題＋檢討初選 2014",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2192,11 +2182,11 @@
    "date": "2027-04-03",
    "weekday": "六",
    "items": [
-    {"id": 10015, "lesson": "初選歷屆", "topic": "初選 2012", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
+    {"id": 10014, "lesson": "初選歷屆", "topic": "初選 2013", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選 2012",
+    "圖書館": "計時作答：初選 2013",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2230,11 +2220,11 @@
    "date": "2027-04-06",
    "weekday": "二",
    "items": [
-    {"id": 10115, "lesson": "初選歷屆", "topic": "初選 2012 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"}
+    {"id": 10114, "lesson": "初選歷屆", "topic": "初選 2013 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"}
    ],
    "plan": {
     "學校": "學校課業",
-    "圖書館": "檢討初選 2012",
+    "圖書館": "檢討初選 2013",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2282,11 +2272,11 @@
    "date": "2027-04-10",
    "weekday": "六",
    "items": [
-    {"id": 10016, "lesson": "初選歷屆", "topic": "初選 2011", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
+    {"id": 10015, "lesson": "初選歷屆", "topic": "初選 2012", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選 2011",
+    "圖書館": "計時作答：初選 2012",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2295,12 +2285,12 @@
    "date": "2027-04-11",
    "weekday": "日",
    "items": [
-    {"id": 10116, "lesson": "初選歷屆", "topic": "初選 2011 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10115, "lesson": "初選歷屆", "topic": "初選 2012 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 15401, "lesson": "四期第1部", "topic": "推導＋習題 PDF", "q": "推導 四期第1部", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：四期第1部＋檢討初選 2011",
+    "圖書館": "推導 PDF：四期第1部＋檢討初選 2012",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2386,11 +2376,11 @@
    "date": "2027-04-17",
    "weekday": "六",
    "items": [
-    {"id": 10201, "lesson": "初選歷屆", "topic": "初選卷二刷 #1", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10016, "lesson": "初選歷屆", "topic": "初選 2011", "q": "計時作答", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "從近年往前寫；照考試時間計時、不看講義"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #1",
+    "圖書館": "計時作答：初選 2011",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2399,13 +2389,13 @@
    "date": "2027-04-18",
    "weekday": "日",
    "items": [
-    {"id": 10251, "lesson": "初選歷屆", "topic": "初選卷二刷 #1 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10116, "lesson": "初選歷屆", "topic": "初選 2011 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 9013, "lesson": "四期第3部", "topic": "第四期第十三題", "q": "四期習題 #13", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
     {"id": 9014, "lesson": "四期第3部", "topic": "第四期第十四題", "q": "四期習題 #14", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "2 題＋檢討初選卷二刷 #1",
+    "圖書館": "2 題＋檢討初選 2011",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2490,11 +2480,11 @@
    "date": "2027-04-24",
    "weekday": "六",
    "items": [
-    {"id": 10202, "lesson": "初選歷屆", "topic": "初選卷二刷 #2", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10201, "lesson": "初選歷屆", "topic": "初選卷二刷 #1", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #2",
+    "圖書館": "計時作答：初選卷二刷 #1",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2503,12 +2493,12 @@
    "date": "2027-04-25",
    "weekday": "日",
    "items": [
-    {"id": 10252, "lesson": "初選歷屆", "topic": "初選卷二刷 #2 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10251, "lesson": "初選歷屆", "topic": "初選卷二刷 #1 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 15406, "lesson": "四期第6部", "topic": "推導＋習題 PDF", "q": "推導 四期第6部", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：四期第6部＋檢討初選卷二刷 #2",
+    "圖書館": "推導 PDF：四期第6部＋檢討初選卷二刷 #1",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2593,11 +2583,11 @@
    "date": "2027-05-01",
    "weekday": "六",
    "items": [
-    {"id": 10203, "lesson": "初選歷屆", "topic": "初選卷二刷 #3", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10202, "lesson": "初選歷屆", "topic": "初選卷二刷 #2", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #3",
+    "圖書館": "計時作答：初選卷二刷 #2",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2606,12 +2596,12 @@
    "date": "2027-05-02",
    "weekday": "日",
    "items": [
-    {"id": 10253, "lesson": "初選歷屆", "topic": "初選卷二刷 #3 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10252, "lesson": "初選歷屆", "topic": "初選卷二刷 #2 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 9036, "lesson": "四期第8部", "topic": "第四期第三十六題", "q": "四期習題 #36", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "1 題＋檢討初選卷二刷 #3",
+    "圖書館": "1 題＋檢討初選卷二刷 #2",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2694,11 +2684,11 @@
    "date": "2027-05-08",
    "weekday": "六",
    "items": [
-    {"id": 10204, "lesson": "初選歷屆", "topic": "初選卷二刷 #4", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10203, "lesson": "初選歷屆", "topic": "初選卷二刷 #3", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #4",
+    "圖書館": "計時作答：初選卷二刷 #3",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2707,12 +2697,12 @@
    "date": "2027-05-09",
    "weekday": "日",
    "items": [
-    {"id": 10254, "lesson": "初選歷屆", "topic": "初選卷二刷 #4 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10253, "lesson": "初選歷屆", "topic": "初選卷二刷 #3 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 15411, "lesson": "四期第11部", "topic": "推導＋習題 PDF", "q": "推導 四期第11部", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：四期第11部＋檢討初選卷二刷 #4",
+    "圖書館": "推導 PDF：四期第11部＋檢討初選卷二刷 #3",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2797,11 +2787,11 @@
    "date": "2027-05-15",
    "weekday": "六",
    "items": [
-    {"id": 10205, "lesson": "初選歷屆", "topic": "初選卷二刷 #5", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10204, "lesson": "初選歷屆", "topic": "初選卷二刷 #4", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #5",
+    "圖書館": "計時作答：初選卷二刷 #4",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2810,12 +2800,12 @@
    "date": "2027-05-16",
    "weekday": "日",
    "items": [
-    {"id": 10255, "lesson": "初選歷屆", "topic": "初選卷二刷 #5 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10254, "lesson": "初選歷屆", "topic": "初選卷二刷 #4 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 9056, "lesson": "四期第13部", "topic": "第四期第五十六題", "q": "四期習題 #56", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "1 題＋檢討初選卷二刷 #5",
+    "圖書館": "1 題＋檢討初選卷二刷 #4",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2898,11 +2888,11 @@
    "date": "2027-05-22",
    "weekday": "六",
    "items": [
-    {"id": 10206, "lesson": "初選歷屆", "topic": "初選卷二刷 #6", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10205, "lesson": "初選歷屆", "topic": "初選卷二刷 #5", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #6",
+    "圖書館": "計時作答：初選卷二刷 #5",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -2911,12 +2901,12 @@
    "date": "2027-05-23",
    "weekday": "日",
    "items": [
-    {"id": 10256, "lesson": "初選歷屆", "topic": "初選卷二刷 #6 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10255, "lesson": "初選歷屆", "topic": "初選卷二刷 #5 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 15416, "lesson": "四期第16部", "topic": "推導＋習題 PDF", "q": "推導 四期第16部", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：四期第16部＋檢討初選卷二刷 #6",
+    "圖書館": "推導 PDF：四期第16部＋檢討初選卷二刷 #5",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3001,11 +2991,11 @@
    "date": "2027-05-29",
    "weekday": "六",
    "items": [
-    {"id": 10207, "lesson": "初選歷屆", "topic": "初選卷二刷 #7", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10206, "lesson": "初選歷屆", "topic": "初選卷二刷 #6", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #7",
+    "圖書館": "計時作答：初選卷二刷 #6",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3014,12 +3004,12 @@
    "date": "2027-05-30",
    "weekday": "日",
    "items": [
-    {"id": 10257, "lesson": "初選歷屆", "topic": "初選卷二刷 #7 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10256, "lesson": "初選歷屆", "topic": "初選卷二刷 #6 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 9076, "lesson": "四期第18部", "topic": "第四期第七十六題", "q": "四期習題 #76", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "1 題＋檢討初選卷二刷 #7",
+    "圖書館": "1 題＋檢討初選卷二刷 #6",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3102,11 +3092,11 @@
    "date": "2027-06-05",
    "weekday": "六",
    "items": [
-    {"id": 10208, "lesson": "初選歷屆", "topic": "初選卷二刷 #8", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10207, "lesson": "初選歷屆", "topic": "初選卷二刷 #7", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #8",
+    "圖書館": "計時作答：初選卷二刷 #7",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3115,12 +3105,12 @@
    "date": "2027-06-06",
    "weekday": "日",
    "items": [
-    {"id": 10258, "lesson": "初選歷屆", "topic": "初選卷二刷 #8 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10257, "lesson": "初選歷屆", "topic": "初選卷二刷 #7 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 15421, "lesson": "四期第21部", "topic": "推導＋習題 PDF", "q": "推導 四期第21部", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "推導 PDF：四期第21部＋檢討初選卷二刷 #8",
+    "圖書館": "推導 PDF：四期第21部＋檢討初選卷二刷 #7",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3209,11 +3199,11 @@
    "date": "2027-06-12",
    "weekday": "六",
    "items": [
-    {"id": 10209, "lesson": "初選歷屆", "topic": "初選卷二刷 #9", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10208, "lesson": "初選歷屆", "topic": "初選卷二刷 #8", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #9",
+    "圖書館": "計時作答：初選卷二刷 #8",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3222,13 +3212,13 @@
    "date": "2027-06-13",
    "weekday": "日",
    "items": [
-    {"id": 10259, "lesson": "初選歷屆", "topic": "初選卷二刷 #9 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10258, "lesson": "初選歷屆", "topic": "初選卷二刷 #8 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 9099, "lesson": "四期第24部", "topic": "第四期第九十九題", "q": "四期習題 #99", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"},
     {"id": 9100, "lesson": "四期第24部", "topic": "第四期第十十題", "q": "四期習題 #100", "diff": "", "done": false, "doneAt": null, "slot": "圖書館"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "2 題＋檢討初選卷二刷 #9",
+    "圖書館": "2 題＋檢討初選卷二刷 #8",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3300,11 +3290,11 @@
    "date": "2027-06-19",
    "weekday": "六",
    "items": [
-    {"id": 10210, "lesson": "初選歷屆", "topic": "初選卷二刷 #10", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10209, "lesson": "初選歷屆", "topic": "初選卷二刷 #9", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #10",
+    "圖書館": "計時作答：初選卷二刷 #9",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3313,12 +3303,12 @@
    "date": "2027-06-20",
    "weekday": "日",
    "items": [
-    {"id": 10260, "lesson": "初選歷屆", "topic": "初選卷二刷 #10 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10259, "lesson": "初選歷屆", "topic": "初選卷二刷 #9 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 16005, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#5", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "熟練：錯題重寫＋推導默寫＋檢討初選卷二刷 #10",
+    "圖書館": "熟練：錯題重寫＋推導默寫＋檢討初選卷二刷 #9",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3387,11 +3377,11 @@
    "date": "2027-06-26",
    "weekday": "六",
    "items": [
-    {"id": 10211, "lesson": "初選歷屆", "topic": "初選卷二刷 #11", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10210, "lesson": "初選歷屆", "topic": "初選卷二刷 #10", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #11",
+    "圖書館": "計時作答：初選卷二刷 #10",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3400,12 +3390,12 @@
    "date": "2027-06-27",
    "weekday": "日",
    "items": [
-    {"id": 10261, "lesson": "初選歷屆", "topic": "初選卷二刷 #11 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10260, "lesson": "初選歷屆", "topic": "初選卷二刷 #10 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 16011, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#11", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
-    "圖書館": "熟練：錯題重寫＋推導默寫＋檢討初選卷二刷 #11",
+    "圖書館": "熟練：錯題重寫＋推導默寫＋檢討初選卷二刷 #10",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3479,11 +3469,11 @@
    "date": "2027-07-03",
    "weekday": "六",
    "items": [
-    {"id": 10212, "lesson": "初選歷屆", "topic": "初選卷二刷 #12", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10211, "lesson": "初選歷屆", "topic": "初選卷二刷 #11", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #12",
+    "圖書館": "計時作答：初選卷二刷 #11",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3492,12 +3482,12 @@
    "date": "2027-07-04",
    "weekday": "日",
    "items": [
-    {"id": 10262, "lesson": "初選歷屆", "topic": "初選卷二刷 #12 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10261, "lesson": "初選歷屆", "topic": "初選卷二刷 #11 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 16017, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#17", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
-    "圖書館": "熟練：錯題重寫＋推導默寫＋檢討初選卷二刷 #12",
+    "圖書館": "熟練：錯題重寫＋推導默寫＋檢討初選卷二刷 #11",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3574,11 +3564,11 @@
    "date": "2027-07-10",
    "weekday": "六",
    "items": [
-    {"id": 10213, "lesson": "初選歷屆", "topic": "初選卷二刷 #13", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10212, "lesson": "初選歷屆", "topic": "初選卷二刷 #12", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #13",
+    "圖書館": "計時作答：初選卷二刷 #12",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3587,12 +3577,12 @@
    "date": "2027-07-11",
    "weekday": "日",
    "items": [
-    {"id": 10263, "lesson": "初選歷屆", "topic": "初選卷二刷 #13 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10262, "lesson": "初選歷屆", "topic": "初選卷二刷 #12 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 16022, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#22", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
-    "圖書館": "熟練：錯題重寫＋推導默寫＋檢討初選卷二刷 #13",
+    "圖書館": "熟練：錯題重寫＋推導默寫＋檢討初選卷二刷 #12",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3669,11 +3659,11 @@
    "date": "2027-07-17",
    "weekday": "六",
    "items": [
-    {"id": 10214, "lesson": "初選歷屆", "topic": "初選卷二刷 #14", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10213, "lesson": "初選歷屆", "topic": "初選卷二刷 #13", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #14",
+    "圖書館": "計時作答：初選卷二刷 #13",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3682,12 +3672,12 @@
    "date": "2027-07-18",
    "weekday": "日",
    "items": [
-    {"id": 10264, "lesson": "初選歷屆", "topic": "初選卷二刷 #14 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10263, "lesson": "初選歷屆", "topic": "初選卷二刷 #13 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 16027, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#27", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
-    "圖書館": "熟練：錯題重寫＋推導默寫＋檢討初選卷二刷 #14",
+    "圖書館": "熟練：錯題重寫＋推導默寫＋檢討初選卷二刷 #13",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3765,11 +3755,11 @@
    "date": "2027-07-24",
    "weekday": "六",
    "items": [
-    {"id": 10215, "lesson": "初選歷屆", "topic": "初選卷二刷 #15", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10214, "lesson": "初選歷屆", "topic": "初選卷二刷 #14", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #15",
+    "圖書館": "計時作答：初選卷二刷 #14",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3778,12 +3768,12 @@
    "date": "2027-07-25",
    "weekday": "日",
    "items": [
-    {"id": 10265, "lesson": "初選歷屆", "topic": "初選卷二刷 #15 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10264, "lesson": "初選歷屆", "topic": "初選卷二刷 #14 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 16035, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#35", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
-    "圖書館": "熟練：錯題重寫＋推導默寫＋檢討初選卷二刷 #15",
+    "圖書館": "熟練：錯題重寫＋推導默寫＋檢討初選卷二刷 #14",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3862,11 +3852,11 @@
    "date": "2027-07-31",
    "weekday": "六",
    "items": [
-    {"id": 10216, "lesson": "初選歷屆", "topic": "初選卷二刷 #16", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
+    {"id": 10215, "lesson": "初選歷屆", "topic": "初選卷二刷 #15", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
-    "圖書館": "計時作答：初選卷二刷 #16",
+    "圖書館": "計時作答：初選卷二刷 #15",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3875,12 +3865,12 @@
    "date": "2027-08-01",
    "weekday": "日",
    "items": [
-    {"id": 10266, "lesson": "初選歷屆", "topic": "初選卷二刷 #16 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 10265, "lesson": "初選歷屆", "topic": "初選卷二刷 #15 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
     {"id": 16046, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#46", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
-    "圖書館": "熟練：錯題重寫＋推導默寫＋檢討初選卷二刷 #16",
+    "圖書館": "熟練：錯題重寫＋推導默寫＋檢討初選卷二刷 #15",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3959,12 +3949,11 @@
    "date": "2027-08-07",
    "weekday": "六",
    "items": [
-    {"id": 16057, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#57", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16058, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#58", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 10216, "lesson": "初選歷屆", "topic": "初選卷二刷 #16", "q": "重寫錯題", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "把之前錯過的題重寫一次，不看解答"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
-    "圖書館": "熟練：錯題重寫＋推導默寫 ×2",
+    "圖書館": "計時作答：初選卷二刷 #16",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3973,12 +3962,12 @@
    "date": "2027-08-08",
    "weekday": "日",
    "items": [
-    {"id": 16059, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#59", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16060, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#60", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 10266, "lesson": "初選歷屆", "topic": "初選卷二刷 #16 檢討", "q": "檢討", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "每題寫錯因，回寫到講義那一招"},
+    {"id": 16057, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#57", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
-    "圖書館": "熟練：錯題重寫＋推導默寫 ×2",
+    "圖書館": "熟練：錯題重寫＋推導默寫＋檢討初選卷二刷 #16",
     "早通勤": "建模：看動畫（完整版），在腦中把圖像轉一圈",
     "晚通勤": "建模：閉眼重建今天的物理圖像；講不出來的記下來明天問"
    }
@@ -3987,8 +3976,8 @@
    "date": "2027-08-09",
    "weekday": "一",
    "items": [
-    {"id": 16061, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#61", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16062, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#62", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16058, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#58", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16059, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#59", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4001,8 +3990,8 @@
    "date": "2027-08-10",
    "weekday": "二",
    "items": [
-    {"id": 16063, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#63", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16064, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#64", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16060, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#60", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16061, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#61", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4015,8 +4004,8 @@
    "date": "2027-08-11",
    "weekday": "三",
    "items": [
-    {"id": 16065, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#65", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16066, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#66", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16062, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#62", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16063, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#63", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4029,8 +4018,8 @@
    "date": "2027-08-12",
    "weekday": "四",
    "items": [
-    {"id": 16067, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#67", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16068, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#68", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16064, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#64", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16065, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#65", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4043,8 +4032,8 @@
    "date": "2027-08-13",
    "weekday": "五",
    "items": [
-    {"id": 16069, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#69", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16070, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#70", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16066, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#66", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16067, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#67", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4057,8 +4046,8 @@
    "date": "2027-08-14",
    "weekday": "六",
    "items": [
-    {"id": 16071, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#71", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16072, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#72", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16068, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#68", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16069, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#69", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4071,8 +4060,8 @@
    "date": "2027-08-15",
    "weekday": "日",
    "items": [
-    {"id": 16073, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#73", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16074, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#74", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16070, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#70", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16071, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#71", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4085,8 +4074,8 @@
    "date": "2027-08-16",
    "weekday": "一",
    "items": [
-    {"id": 16075, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#75", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16076, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#76", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16072, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#72", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16073, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#73", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4099,8 +4088,8 @@
    "date": "2027-08-17",
    "weekday": "二",
    "items": [
-    {"id": 16077, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#77", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16078, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#78", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16074, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#74", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16075, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#75", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4113,8 +4102,8 @@
    "date": "2027-08-18",
    "weekday": "三",
    "items": [
-    {"id": 16079, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#79", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16080, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#80", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16076, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#76", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16077, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#77", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4127,8 +4116,8 @@
    "date": "2027-08-19",
    "weekday": "四",
    "items": [
-    {"id": 16081, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#81", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16082, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#82", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16078, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#78", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16079, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#79", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4141,8 +4130,8 @@
    "date": "2027-08-20",
    "weekday": "五",
    "items": [
-    {"id": 16083, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#83", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16084, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#84", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16080, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#80", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16081, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#81", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4155,8 +4144,8 @@
    "date": "2027-08-21",
    "weekday": "六",
    "items": [
-    {"id": 16085, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#85", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16086, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#86", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16082, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#82", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16083, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#83", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4169,8 +4158,8 @@
    "date": "2027-08-22",
    "weekday": "日",
    "items": [
-    {"id": 16087, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#87", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16088, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#88", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16084, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#84", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16085, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#85", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4183,8 +4172,8 @@
    "date": "2027-08-23",
    "weekday": "一",
    "items": [
-    {"id": 16089, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#89", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16090, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#90", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16086, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#86", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16087, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#87", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4197,8 +4186,8 @@
    "date": "2027-08-24",
    "weekday": "二",
    "items": [
-    {"id": 16091, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#91", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16092, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#92", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16088, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#88", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16089, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#89", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4211,8 +4200,8 @@
    "date": "2027-08-25",
    "weekday": "三",
    "items": [
-    {"id": 16093, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#93", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16094, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#94", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16090, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#90", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16091, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#91", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4225,8 +4214,8 @@
    "date": "2027-08-26",
    "weekday": "四",
    "items": [
-    {"id": 16095, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#95", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16096, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#96", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16092, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#92", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16093, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#93", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4239,8 +4228,8 @@
    "date": "2027-08-27",
    "weekday": "五",
    "items": [
-    {"id": 16097, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#97", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16098, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#98", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16094, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#94", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16095, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#95", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4253,8 +4242,8 @@
    "date": "2027-08-28",
    "weekday": "六",
    "items": [
-    {"id": 16099, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#99", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16100, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#100", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16096, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#96", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16097, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#97", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4267,8 +4256,8 @@
    "date": "2027-08-29",
    "weekday": "日",
    "items": [
-    {"id": 16101, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#101", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16102, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#102", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16098, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#98", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16099, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#99", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "暑假：推導和題目併進圖書館",
@@ -4281,7 +4270,7 @@
    "date": "2027-08-30",
    "weekday": "一",
    "items": [
-    {"id": 16103, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#103", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16100, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#100", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4293,7 +4282,7 @@
    "date": "2027-08-31",
    "weekday": "二",
    "items": [
-    {"id": 16104, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#104", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16101, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#101", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4305,7 +4294,7 @@
    "date": "2027-09-01",
    "weekday": "三",
    "items": [
-    {"id": 16105, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#105", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16102, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#102", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4317,7 +4306,7 @@
    "date": "2027-09-02",
    "weekday": "四",
    "items": [
-    {"id": 16106, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#106", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16103, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#103", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4329,7 +4318,7 @@
    "date": "2027-09-03",
    "weekday": "五",
    "items": [
-    {"id": 16107, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#107", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16104, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#104", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4341,7 +4330,7 @@
    "date": "2027-09-04",
    "weekday": "六",
    "items": [
-    {"id": 16108, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#108", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16105, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#105", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4354,7 +4343,7 @@
    "date": "2027-09-05",
    "weekday": "日",
    "items": [
-    {"id": 16109, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#109", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16106, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#106", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4367,7 +4356,7 @@
    "date": "2027-09-06",
    "weekday": "一",
    "items": [
-    {"id": 16110, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#110", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16107, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#107", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4379,7 +4368,7 @@
    "date": "2027-09-07",
    "weekday": "二",
    "items": [
-    {"id": 16111, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#111", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16108, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#108", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4391,7 +4380,7 @@
    "date": "2027-09-08",
    "weekday": "三",
    "items": [
-    {"id": 16112, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#112", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16109, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#109", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4403,7 +4392,7 @@
    "date": "2027-09-09",
    "weekday": "四",
    "items": [
-    {"id": 16113, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#113", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16110, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#110", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4415,7 +4404,7 @@
    "date": "2027-09-10",
    "weekday": "五",
    "items": [
-    {"id": 16114, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#114", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16111, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#111", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4427,7 +4416,7 @@
    "date": "2027-09-11",
    "weekday": "六",
    "items": [
-    {"id": 16115, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#115", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16112, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#112", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4440,7 +4429,7 @@
    "date": "2027-09-12",
    "weekday": "日",
    "items": [
-    {"id": 16116, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#116", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16113, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#113", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4453,7 +4442,7 @@
    "date": "2027-09-13",
    "weekday": "一",
    "items": [
-    {"id": 16117, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#117", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16114, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#114", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4465,7 +4454,7 @@
    "date": "2027-09-14",
    "weekday": "二",
    "items": [
-    {"id": 16118, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#118", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16115, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#115", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4477,8 +4466,8 @@
    "date": "2027-09-15",
    "weekday": "三",
    "items": [
-    {"id": 16119, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#119", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16120, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#120", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16116, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#116", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16117, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#117", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4491,7 +4480,7 @@
    "date": "2027-09-16",
    "weekday": "四",
    "items": [
-    {"id": 16121, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#121", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16118, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#118", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4503,7 +4492,7 @@
    "date": "2027-09-17",
    "weekday": "五",
    "items": [
-    {"id": 16122, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#122", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16119, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#119", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4515,7 +4504,7 @@
    "date": "2027-09-18",
    "weekday": "六",
    "items": [
-    {"id": 16123, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#123", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16120, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#120", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4528,7 +4517,7 @@
    "date": "2027-09-19",
    "weekday": "日",
    "items": [
-    {"id": 16124, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#124", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16121, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#121", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4541,7 +4530,7 @@
    "date": "2027-09-20",
    "weekday": "一",
    "items": [
-    {"id": 16125, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#125", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16122, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#122", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4553,7 +4542,7 @@
    "date": "2027-09-21",
    "weekday": "二",
    "items": [
-    {"id": 16126, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#126", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16123, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#123", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4565,7 +4554,7 @@
    "date": "2027-09-22",
    "weekday": "三",
    "items": [
-    {"id": 16127, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#127", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16124, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#124", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4577,7 +4566,7 @@
    "date": "2027-09-23",
    "weekday": "四",
    "items": [
-    {"id": 16128, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#128", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16125, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#125", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4589,7 +4578,7 @@
    "date": "2027-09-24",
    "weekday": "五",
    "items": [
-    {"id": 16129, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#129", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16126, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#126", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4601,7 +4590,7 @@
    "date": "2027-09-25",
    "weekday": "六",
    "items": [
-    {"id": 16130, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#130", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16127, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#127", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4614,7 +4603,7 @@
    "date": "2027-09-26",
    "weekday": "日",
    "items": [
-    {"id": 16131, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#131", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16128, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#128", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4627,7 +4616,7 @@
    "date": "2027-09-27",
    "weekday": "一",
    "items": [
-    {"id": 16132, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#132", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16129, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#129", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4639,8 +4628,8 @@
    "date": "2027-09-28",
    "weekday": "二",
    "items": [
-    {"id": 16133, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#133", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16134, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#134", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16130, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#130", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16131, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#131", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4653,7 +4642,7 @@
    "date": "2027-09-29",
    "weekday": "三",
    "items": [
-    {"id": 16135, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#135", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16132, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#132", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4665,7 +4654,7 @@
    "date": "2027-09-30",
    "weekday": "四",
    "items": [
-    {"id": 16136, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#136", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16133, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#133", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4677,7 +4666,7 @@
    "date": "2027-10-01",
    "weekday": "五",
    "items": [
-    {"id": 16137, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#137", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16134, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#134", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4689,7 +4678,7 @@
    "date": "2027-10-02",
    "weekday": "六",
    "items": [
-    {"id": 16138, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#138", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16135, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#135", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4702,7 +4691,7 @@
    "date": "2027-10-03",
    "weekday": "日",
    "items": [
-    {"id": 16139, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#139", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16136, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#136", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4715,7 +4704,7 @@
    "date": "2027-10-04",
    "weekday": "一",
    "items": [
-    {"id": 16140, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#140", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16137, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#137", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4727,7 +4716,7 @@
    "date": "2027-10-05",
    "weekday": "二",
    "items": [
-    {"id": 16141, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#141", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16138, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#138", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4739,7 +4728,7 @@
    "date": "2027-10-06",
    "weekday": "三",
    "items": [
-    {"id": 16142, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#142", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16139, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#139", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4751,7 +4740,7 @@
    "date": "2027-10-07",
    "weekday": "四",
    "items": [
-    {"id": 16143, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#143", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16140, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#140", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4763,7 +4752,7 @@
    "date": "2027-10-08",
    "weekday": "五",
    "items": [
-    {"id": 16144, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#144", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16141, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#141", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4775,7 +4764,7 @@
    "date": "2027-10-09",
    "weekday": "六",
    "items": [
-    {"id": 16145, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#145", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16142, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#142", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4788,7 +4777,7 @@
    "date": "2027-10-10",
    "weekday": "日",
    "items": [
-    {"id": 16146, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#146", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16143, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#143", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4801,8 +4790,8 @@
    "date": "2027-10-11",
    "weekday": "一",
    "items": [
-    {"id": 16147, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#147", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
-    {"id": 16148, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#148", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16144, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#144", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"},
+    {"id": 16145, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#145", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4815,7 +4804,7 @@
    "date": "2027-10-12",
    "weekday": "二",
    "items": [
-    {"id": 16149, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#149", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16146, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#146", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4827,7 +4816,7 @@
    "date": "2027-10-13",
    "weekday": "三",
    "items": [
-    {"id": 16150, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#150", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16147, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#147", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4839,7 +4828,7 @@
    "date": "2027-10-14",
    "weekday": "四",
    "items": [
-    {"id": 16151, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#151", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16148, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#148", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4851,7 +4840,7 @@
    "date": "2027-10-15",
    "weekday": "五",
    "items": [
-    {"id": 16152, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#152", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16149, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#149", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4863,7 +4852,7 @@
    "date": "2027-10-16",
    "weekday": "六",
    "items": [
-    {"id": 16153, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#153", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16150, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#150", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4876,7 +4865,7 @@
    "date": "2027-10-17",
    "weekday": "日",
    "items": [
-    {"id": 16154, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#154", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16151, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#151", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4889,7 +4878,7 @@
    "date": "2027-10-18",
    "weekday": "一",
    "items": [
-    {"id": 16155, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#155", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16152, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#152", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4901,7 +4890,7 @@
    "date": "2027-10-19",
    "weekday": "二",
    "items": [
-    {"id": 16156, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#156", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16153, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#153", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4913,7 +4902,7 @@
    "date": "2027-10-20",
    "weekday": "三",
    "items": [
-    {"id": 16157, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#157", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16154, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#154", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4925,7 +4914,7 @@
    "date": "2027-10-21",
    "weekday": "四",
    "items": [
-    {"id": 16158, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#158", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16155, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#155", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4937,7 +4926,7 @@
    "date": "2027-10-22",
    "weekday": "五",
    "items": [
-    {"id": 16159, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#159", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16156, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#156", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -4975,7 +4964,7 @@
    "date": "2027-10-25",
    "weekday": "一",
    "items": [
-    {"id": 16160, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#160", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16157, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#157", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "週末／假日：推導和題目併進圖書館",
@@ -4988,7 +4977,7 @@
    "date": "2027-10-26",
    "weekday": "二",
    "items": [
-    {"id": 16161, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#161", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16158, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#158", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -5026,7 +5015,7 @@
    "date": "2027-10-29",
    "weekday": "五",
    "items": [
-    {"id": 16162, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#162", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16159, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#159", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -5064,7 +5053,7 @@
    "date": "2027-11-01",
    "weekday": "一",
    "items": [
-    {"id": 16163, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#163", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16160, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#160", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
@@ -5076,7 +5065,7 @@
    "date": "2027-11-02",
    "weekday": "二",
    "items": [
-    {"id": 16164, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#164", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
+    {"id": 16161, "lesson": "熟練", "topic": "錯題重寫＋推導默寫", "q": "#161", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "挑之前寫錯的題重寫、挑一份推導 PDF 不看講義默寫一次"}
    ],
    "plan": {
     "學校": "熟練：錯題重寫＋推導默寫（推到熟、寫到順）",
