@@ -25,12 +25,8 @@ RWIN = 16.0        # 樹內部的縱向閉合（pt）：列與列之間小於 2�
 BOTTOM_MIN = 45.0  # 樹下方的空白至少這麼高才獨立成一區
 FS_MIN = 6.0       # 最小字級（pt）
 
-FONTS = [
-    dict(id='sans',  fam="'Noto Sans CJK TC'",  w=(900, 700, 500), css=None),
-    dict(id='kai',   fam="'LXGW WenKai TC'",    w=(700, 700, 400), css='lxgw-wenkai-tc'),
-    dict(id='serif', fam="'Noto Serif CJK TC'", w=(900, 700, 600), css=None),
-    dict(id='round', fam="'Huninn'",            w=(400, 400, 400), css='huninn'),
-    dict(id='hand',  fam="'Iansui'",            w=(400, 400, 400), css='iansui'),
+FONTS = [   # 雲圖只用一種和正文（Noto Sans／Serif CJK TC）不同的字體：霞鶩文楷
+    dict(id='kai', fam="'LXGW WenKai TC'", w=(700, 700, 400), css='lxgw-wenkai-tc'),
 ]
 # 淺色調色盤（色相, 飽和度）
 HUES = [(212, 58), (262, 46), (338, 52), (22, 62), (152, 38), (188, 50), (42, 60), (290, 34)]
