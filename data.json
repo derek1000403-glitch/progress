@@ -1,6 +1,6 @@
 {
  "title": "物奧進度",
- "updated": "2026-12-03",
+ "updated": "2026-12-05",
  "days": [
   {
    "date": "2026-11-02",
@@ -306,7 +306,7 @@
    "date": "2026-12-04",
    "weekday": "五",
    "items": [
-    {"id": 911, "lesson": "二期影片", "topic": "同步衛星", "q": "LEC34", "diff": "", "done": false, "doneAt": null, "slot": "圖書館", "redo": true, "redoAt": "2026-11-29"},
+    {"id": 911, "lesson": "二期影片", "topic": "同步衛星", "q": "LEC34", "diff": "", "done": true, "doneAt": "2026-12-05", "slot": "圖書館", "note": "觀念（殼層定理、LRL 向量）已看完；例題到學校看"},
     {"id": 15006, "lesson": "L06", "topic": "推導＋習題 PDF", "q": "推導 L06", "diff": "", "done": false, "doneAt": null, "slot": "學校", "note": "把影片裡的推導自己推到熟（不看講義推得出來才算）"}
    ],
    "plan": {
